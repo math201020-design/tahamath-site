@@ -5788,7 +5788,7 @@
   {
    "path": "g10-advanced/haykal-1-written/index.html",
    "src": "site/g10-advanced/haykal-1-written/index.html",
-   "sha256": "3e3887993eabdd1186c1e9787843fe5c95bef9dfff1500a395ec39f993d546a6"
+   "sha256": "3635ef839e1186fb8cae124a89329516456c8ee83ac255bb1ef148f15f1ead0b"
   },
   {
    "path": "g10-advanced/haykal-2/index.html",
@@ -5798,7 +5798,7 @@
   {
    "path": "g10-advanced/haykal-2-written/index.html",
    "src": "site/g10-advanced/haykal-2-written/index.html",
-   "sha256": "3f8705733044cf4e733b72800ce7484cb83ff6c634f6e92f401ab551d869e989"
+   "sha256": "73b1faeca417fb3d9f4f8c8b23f4f2d19d72ab05be68b2bafc3f896eef7e3b97"
   },
   {
    "path": "g10-advanced/haykal-3/index.html",
@@ -5808,7 +5808,7 @@
   {
    "path": "g10-advanced/haykal-3-written/index.html",
    "src": "site/g10-advanced/haykal-3-written/index.html",
-   "sha256": "9b34b8f359e3f9bbc32b94787648826fcc4e17d4ed4d3736839837c0f10d7e6d"
+   "sha256": "54d4edebc07a85edbd77de94c445a72d0235d20ee39f370d0e7c8e1dd9c03d0b"
   },
   {
    "path": "g10-advanced/haykal-4/index.html",
@@ -5818,7 +5818,7 @@
   {
    "path": "g10-advanced/haykal-4-written/index.html",
    "src": "site/g10-advanced/haykal-4-written/index.html",
-   "sha256": "b29c1fe964738e6235efad95b40e3c994445c77bb9c662ac979e4b0b37688eee"
+   "sha256": "f0721992fadcdce8996a5ed310c173514dc1a0db6ddb9ee1c2baf30f34fa3b9c"
   },
   {
    "path": "g10-general/index.html",
