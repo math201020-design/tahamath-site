@@ -3493,7 +3493,7 @@
   {
    "path": "g11-advanced-bridge/index.html",
    "src": "site/g11-advanced-bridge/index.html",
-   "sha256": "e62c1c0c6690f7129825e67f8de533ff55dceff9d3ea2d4907164290f3b83788"
+   "sha256": "70e29abaa00a541f2e8268627e2a9f8e5835aa370fd908a68f9af33222de272a"
   },
   {
    "path": "g11-advanced-bridge/mistakes/index.html",
@@ -4403,7 +4403,7 @@
   {
    "path": "g11-general-bridge/index.html",
    "src": "site/g11-general-bridge/index.html",
-   "sha256": "dcd98c6580030ae52e135625fe6e7d2913575d53a49cab09739bbc2159219987"
+   "sha256": "35a3dbcd5cf9a533d115e8c2256c904259c2502d01354c99b82d37da330d6aeb"
   },
   {
    "path": "g11-general-bridge/mistakes/index.html",
