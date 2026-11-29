@@ -7244,6 +7244,11 @@
    "path": "g12-general/haykal-5-written/index.html",
    "src": "site/g12-general/haykal-5-written/index.html",
    "sha256": "cbcefbf2e482c0d7ff728278f9751573d1240ab106ceb5a37df8378626ea9d9e"
+  },
+  {
+   "path": "g10-general/t1/index.html",
+   "src": "site/g10-general/t1/index.html",
+   "sha256": "1f9f3796e98fb318e20133b279aad9033e9b1b794d4d86df9c9767d03a11fcfd"
   }
  ]
 }
