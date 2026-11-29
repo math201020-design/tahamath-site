@@ -173,7 +173,7 @@
   {
    "path": "g11-advanced-bridge/band-1/index.html",
    "src": "site/g11-advanced-bridge/band-1/index.html",
-   "sha256": "e320bbaa5640aa1ac7eea7e12ad4c4a103221e51716039c12b9bbc5c8f68601b"
+   "sha256": "76a4a92bada4351f8ddc7fe3240fa39192ecb8b7588dabd270ab82e31a28fafb"
   },
   {
    "path": "g11-advanced-bridge/band-10/img/03457d437407.png",
@@ -353,7 +353,7 @@
   {
    "path": "g11-advanced-bridge/band-10/index.html",
    "src": "site/g11-advanced-bridge/band-10/index.html",
-   "sha256": "50c60a4dde4e9653b9180133ad390202c80693bede21b0cdda8341fe6fd16244"
+   "sha256": "8f63f54b6b8fec10d8da5e7c843d14b99b41482151f38fcb64e0d7ae26ce191d"
   },
   {
    "path": "g11-advanced-bridge/band-11/img/0579718d7bc0.png",
@@ -863,7 +863,7 @@
   {
    "path": "g11-advanced-bridge/band-13/index.html",
    "src": "site/g11-advanced-bridge/band-13/index.html",
-   "sha256": "9863dabac0b9257422d09ca6e9895a9966a0aeaa9de61a1db23092c7940ac399"
+   "sha256": "62ba1d5c1bedfaad272e336c0dfcb377d043e21da9b933606ca08c28b6c2fa60"
   },
   {
    "path": "g11-advanced-bridge/band-14/img/03896c361c6d.png",
@@ -1228,7 +1228,7 @@
   {
    "path": "g11-advanced-bridge/band-15/index.html",
    "src": "site/g11-advanced-bridge/band-15/index.html",
-   "sha256": "e5daaebf10fedd32c10b544125b06f831d3cf899ab23fae9089af12225cfcfbd"
+   "sha256": "c67ca29deca621423fd13c324eef355e9a8dc9c32a952b9c1bdb39ecda52d2cd"
   },
   {
    "path": "g11-advanced-bridge/band-16/img/048044994727.png",
@@ -1688,7 +1688,7 @@
   {
    "path": "g11-advanced-bridge/band-18/index.html",
    "src": "site/g11-advanced-bridge/band-18/index.html",
-   "sha256": "22de235ed2ad19f1a896be0841624303148cda516345f572b569143c4fe210fc"
+   "sha256": "a1e14c9e2c2c0fdcf6d3654066fa0196a8937a83027c6600b4741dc6a432e677"
   },
   {
    "path": "g11-advanced-bridge/band-19/img/07794879ce8d.png",
@@ -1843,7 +1843,7 @@
   {
    "path": "g11-advanced-bridge/band-19/index.html",
    "src": "site/g11-advanced-bridge/band-19/index.html",
-   "sha256": "24140c82e6028f8900cd49fa5e8fa68c376326f392b926a1540c99e716dfd7cb"
+   "sha256": "645193f717fdf9c0a2947218474ff2c62fbb27e3c608e63d873bace765cac1e7"
   },
   {
    "path": "g11-advanced-bridge/band-2/img/079b6d528b46.png",
@@ -2168,7 +2168,7 @@
   {
    "path": "g11-advanced-bridge/band-20/index.html",
    "src": "site/g11-advanced-bridge/band-20/index.html",
-   "sha256": "ba378b31653b040c3be73024e550d1924f5af2fae190504ea4c4a3ce1c98889f"
+   "sha256": "885d89001ec45f04de1e06359133a24329038a0b7d4e5a0d1835338175397922"
   },
   {
    "path": "g11-advanced-bridge/band-21/index.html",
@@ -2378,7 +2378,7 @@
   {
    "path": "g11-advanced-bridge/band-3/index.html",
    "src": "site/g11-advanced-bridge/band-3/index.html",
-   "sha256": "17e40adab592822ec18c085c68a9fd7778cc1517fc895e976988ddc14f72cc91"
+   "sha256": "f80593b46aea154541a69bda3096a2915303c74cf1dec6ce39b1d5c26cde388a"
   },
   {
    "path": "g11-advanced-bridge/band-4/img/00bfa49682c7.png",
@@ -2583,7 +2583,7 @@
   {
    "path": "g11-advanced-bridge/band-4/index.html",
    "src": "site/g11-advanced-bridge/band-4/index.html",
-   "sha256": "a5fe80619884173ee4dfc3c07fe5368d07708a992cccb6e828b53f49ef0a5956"
+   "sha256": "3e5e572cef6f3360d460cbfb2baf058d4f5ee48efd0464d7a9068976e8aa331b"
   },
   {
    "path": "g11-advanced-bridge/band-5/img/02f8cb7437b7.png",
@@ -2768,7 +2768,7 @@
   {
    "path": "g11-advanced-bridge/band-5/index.html",
    "src": "site/g11-advanced-bridge/band-5/index.html",
-   "sha256": "404152824df7983814e2daf8320d89b5ef749d9257852b168ea3c8d721b8b40c"
+   "sha256": "305b1be55290efb082e6fc51e39a2530401c520a56900f12de02bb6244f8ac2d"
   },
   {
    "path": "g11-advanced-bridge/band-6/img/03d9c386bfde.png",
@@ -2948,7 +2948,7 @@
   {
    "path": "g11-advanced-bridge/band-6/index.html",
    "src": "site/g11-advanced-bridge/band-6/index.html",
-   "sha256": "0451892f107a7b708b6a636eac71f09f739e37835d16ec9cee15f08bdd480d77"
+   "sha256": "03fff0de60f61c42fc48fc0e571080530cd68373ce14147ff1c11a47e24af184"
   },
   {
    "path": "g11-advanced-bridge/band-7/img/015670eaf2aa.png",
@@ -3108,7 +3108,7 @@
   {
    "path": "g11-advanced-bridge/band-7/index.html",
    "src": "site/g11-advanced-bridge/band-7/index.html",
-   "sha256": "e3b089a373f70d792875d794d20780bea4369cd5e7a4886949c7fe5aee6038c9"
+   "sha256": "f31b4b79e050c4e21ad01b3104e2fc59c52fdf280c90a6f582e4e1feb474ef7b"
   },
   {
    "path": "g11-advanced-bridge/band-8/img/02eab78e67c8.png",
@@ -3278,7 +3278,7 @@
   {
    "path": "g11-advanced-bridge/band-8/index.html",
    "src": "site/g11-advanced-bridge/band-8/index.html",
-   "sha256": "dcfa96880739b89f56253029964f8f35feecb111e0e78a3f817e8919882c5ecb"
+   "sha256": "8ab5a9c6a5df57fada1187a36cc347dd5acde97a357f993f8b135293edede444"
   },
   {
    "path": "g11-advanced-bridge/band-9/img/0056201408d1.png",
@@ -3448,7 +3448,7 @@
   {
    "path": "g11-advanced-bridge/band-9/index.html",
    "src": "site/g11-advanced-bridge/band-9/index.html",
-   "sha256": "99fa25c2a0657a63886c03417792b552054db374c016e2a642c6542500c79ecc"
+   "sha256": "8e44c9011ecf2764bae2a6bdb6088a7c3e34659e11c78d3040e3978864e1b066"
   },
   {
    "path": "g11-advanced-bridge/haykal-1-written/index.html",
@@ -3488,7 +3488,7 @@
   {
    "path": "g11-advanced-bridge/haykal-4/index.html",
    "src": "site/g11-advanced-bridge/haykal-4/index.html",
-   "sha256": "ae65be5afff85a988d98eec61f9ad4d888e211e96c926f537c6ad6150c8b0e7f"
+   "sha256": "fd3385edf55d62c9bb375a83acdb4fa700d0a9c16dbe81f84f8b24b8a4ff87aa"
   },
   {
    "path": "g11-advanced-bridge/index.html",
