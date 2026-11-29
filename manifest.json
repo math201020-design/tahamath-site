@@ -3488,7 +3488,7 @@
   {
    "path": "g11-advanced-bridge/haykal-4/index.html",
    "src": "site/g11-advanced-bridge/haykal-4/index.html",
-   "sha256": "e9c97af35dda6a96fb8cf619ba858b18946b24ef282e5c43cf30a45e1a0d4733"
+   "sha256": "e0b022e446f727149ba6b97082345120718741715d54611a252a718bd6a31f01"
   },
   {
    "path": "g11-advanced-bridge/index.html",
@@ -5053,7 +5053,7 @@
   {
    "path": "g12-advanced/en/haykal-1-written/index.html",
    "src": "site/g12-advanced/en/haykal-1-written/index.html",
-   "sha256": "cdae7885c18461fa93a0b264e4cffcc7eb246bda3ebfa47bcd569f2db2b2d9ec"
+   "sha256": "ac5fa42cb82db1da5759e9c6f88e25e09e3b32a3707813f5a3b9d39ad79c47eb"
   },
   {
    "path": "g12-advanced/en/haykal-1/index.html",
@@ -5063,7 +5063,7 @@
   {
    "path": "g12-advanced/en/haykal-2-written/index.html",
    "src": "site/g12-advanced/en/haykal-2-written/index.html",
-   "sha256": "bf55fbd0488bb2073b7c00f623a38e5d35dba48272f5e19c406d5fed63002e7b"
+   "sha256": "1cfeb4cac755798a49e74cbf042a61ad758b8dcecd9b79e4b6b7a457450f0385"
   },
   {
    "path": "g12-advanced/en/haykal-2/index.html",
@@ -5073,7 +5073,7 @@
   {
    "path": "g12-advanced/en/haykal-3-written/index.html",
    "src": "site/g12-advanced/en/haykal-3-written/index.html",
-   "sha256": "c247064929dda87fcd5863f9bb675fa1b28d0eea208161be8aa2d3279b6c1641"
+   "sha256": "c1f1069d9e420bdfa630b32e775720483acec2d03535b67cba0ecb71d92a200d"
   },
   {
    "path": "g12-advanced/en/haykal-3/index.html",
@@ -5083,7 +5083,7 @@
   {
    "path": "g12-advanced/en/haykal-4-written/index.html",
    "src": "site/g12-advanced/en/haykal-4-written/index.html",
-   "sha256": "e8ac3852242200c830534a9cf7354a818a8d2a4fc8bc8c544b5019e7aa8aa148"
+   "sha256": "4887a9a46ab541764c6aeb48adeadbbfa0f9eff4517cb1d87ec2451491d1cf84"
   },
   {
    "path": "g12-advanced/en/haykal-4/index.html",
@@ -5618,7 +5618,7 @@
   {
    "path": "g12-general/haykal-1/index.html",
    "src": "site/g12-general/haykal-1/index.html",
-   "sha256": "2ceda8fa674efc24e6d12a796db2fc620d54bea22d764946e28d5a863ed9e9a2"
+   "sha256": "f5c44922037e2b2477cc9be3a0c78b84f70ae8d6c4f36a09ef4e8d79945b29ee"
   },
   {
    "path": "g12-general/haykal-2-written/index.html",
@@ -5628,7 +5628,7 @@
   {
    "path": "g12-general/haykal-2/index.html",
    "src": "site/g12-general/haykal-2/index.html",
-   "sha256": "b235aa284f8c3679607d0e3ad41e7bb2254df98767651845c5b506c822a26969"
+   "sha256": "e4c91b3ede1b02b49c4d8d66ed424d0eb5c417a513f5d2571067e3321d244197"
   },
   {
    "path": "g12-general/haykal-3-written/index.html",
@@ -5638,7 +5638,7 @@
   {
    "path": "g12-general/haykal-3/index.html",
    "src": "site/g12-general/haykal-3/index.html",
-   "sha256": "db30a1ca9352fa94b53c1480428db79d3e5f827baae7378b5d2de11dd77cac1b"
+   "sha256": "da7b64bde60ea9e50b9e58ecb8acfa899b4938e3e99b4a98b3fdabeddfb69259"
   },
   {
    "path": "g12-general/haykal-4-written/index.html",
@@ -5648,7 +5648,7 @@
   {
    "path": "g12-general/haykal-4/index.html",
    "src": "site/g12-general/haykal-4/index.html",
-   "sha256": "27b261bd0ab209473770832cea29f4d88112c5aba926b405d23227f079659a03"
+   "sha256": "5ee6b164f163f6b17cc15fff5b7ae54c307a9f3a950a448e6b232df1670cfb75"
   },
   {
    "path": "g12-general/mastery-6/index.html",
@@ -5703,22 +5703,22 @@
   {
    "path": "g12-general/practice-16-20-1/index.html",
    "src": "site/g12-general/practice-16-20-1/index.html",
-   "sha256": "625da1be0eb2acc93fe8b7d7b18b9a4ce9a1b1ca32ba495f3ff422f88c04af38"
+   "sha256": "d389f5dff2bb5c711b65c5dd1767cedbed448ba5f08c6b2981145e3e7e25dc6c"
   },
   {
    "path": "g12-general/practice-16-20-2/index.html",
    "src": "site/g12-general/practice-16-20-2/index.html",
-   "sha256": "e7921442cf9e750c1aad442e4cb96a2e01af48678c978f254e6a604a160d295f"
+   "sha256": "25f1ab7719661f665c2f095bd747a6ef1a4dfa3408391fc089f6af795e31199c"
   },
   {
    "path": "g12-general/practice-16-20-3/index.html",
    "src": "site/g12-general/practice-16-20-3/index.html",
-   "sha256": "7480a143c86833c178c0560e16505dd98b0aef3363e91131826c7259ff3cff52"
+   "sha256": "c63c37c61dfc2ccfc3654ba453f21a54b03a00cc7194f09eed8df1e9e04a30e0"
   },
   {
    "path": "g12-general/practice-16-20-4/index.html",
    "src": "site/g12-general/practice-16-20-4/index.html",
-   "sha256": "14278a7f046cf2ad56c8a27b3687005e0906e078ec7721daf9da46b2917761b0"
+   "sha256": "fd6a7705a3e672294521a44fc11309dbb2bfcf4403512c0f75cddaa9bbdf1747"
   },
   {
    "path": "g12-general/practice-21-25-1/index.html",
@@ -6683,22 +6683,22 @@
   {
    "path": "g12-general/en/haykal-1/index.html",
    "src": "site/g12-general/en/haykal-1/index.html",
-   "sha256": "a923165048c0c8e3f99373dbcdd44bb8afa73236423272efe19a4a7e71690981"
+   "sha256": "92f9513b438d1cc3e51e8dbe39eef48aead9968469ca6adbda443136a2df584d"
   },
   {
    "path": "g12-general/en/haykal-2/index.html",
    "src": "site/g12-general/en/haykal-2/index.html",
-   "sha256": "4d998b75137f6d6c935803e89996453e0cb45c0252f3eda56820809494c42534"
+   "sha256": "b21f7b55e61f1930e72f6b3c354d7f7c19fc1cf03a4943d0223125ebe3635bb3"
   },
   {
    "path": "g12-general/en/haykal-3/index.html",
    "src": "site/g12-general/en/haykal-3/index.html",
-   "sha256": "ce1b888a85080636caa5641f258c7354428ac320e3ed06d7c150955d7efa70f6"
+   "sha256": "a046c9288594700d646bc5ad75f6c98a364a09cbde2884389c31f8cf2567232b"
   },
   {
    "path": "g12-general/en/haykal-4/index.html",
    "src": "site/g12-general/en/haykal-4/index.html",
-   "sha256": "644de2a8bbed3ac56e92f5ed1d5ac6adf2c972aef9b2ed5694a485598ba73f98"
+   "sha256": "91e50d5149f3e6202d52388b049f663a366647875f2d92d20267e3d0436cd681"
   },
   {
    "path": "g12-general/en/haykal-1-written/index.html",
@@ -6788,22 +6788,22 @@
   {
    "path": "g12-general/en/practice-16-20-1/index.html",
    "src": "site/g12-general/en/practice-16-20-1/index.html",
-   "sha256": "5b7193bda1b839d247f5bbf5a2e8cce616641bc150e41304fae4e418d2a7dfb4"
+   "sha256": "7f8c2e68415d26c53fb75747f90eaa02331f6398e327aea89fe6edde1cf87566"
   },
   {
    "path": "g12-general/en/practice-16-20-2/index.html",
    "src": "site/g12-general/en/practice-16-20-2/index.html",
-   "sha256": "fb37171a36707c1743f1cef159bd2845afc5b32f87270db02c31ce139a17eec0"
+   "sha256": "594a4091c6cbd1f6d4a1642b28c29034cd7fa1459a9f86a20aa01642d9d3aeb7"
   },
   {
    "path": "g12-general/en/practice-16-20-3/index.html",
    "src": "site/g12-general/en/practice-16-20-3/index.html",
-   "sha256": "5904b6710a1d79fac32f165ad72f68c01f0b8a96b1d9b6d21e357ead8990a496"
+   "sha256": "acb61f5954491fb3979ce7a4b6d07351e779c88b5b893d7d2e6e8d49cabf9cbb"
   },
   {
    "path": "g12-general/en/practice-16-20-4/index.html",
    "src": "site/g12-general/en/practice-16-20-4/index.html",
-   "sha256": "e3692c60889550fcf7be4a1f6f9915e96209b277ca2ca71f16dc9496aeded4e4"
+   "sha256": "74585d50392082f9a21ec3b650dea5ce21d9e10ac2bcb3f88096a499c26ce4c8"
   },
   {
    "path": "g12-general/en/practice-21-25-1/index.html",
@@ -7203,7 +7203,7 @@
   {
    "path": "g12-advanced/en/haykal-enrichment-written/index.html",
    "src": "site/g12-advanced/en/haykal-enrichment-written/index.html",
-   "sha256": "2277252863ade4b87aa50d89b1183ed66dee51ed2cbef8a655cd23750d7c4cc4"
+   "sha256": "b9f67bb9a9f20b399945b50857c3dfcf74eee5f21c3133f2c78381e8b676a899"
   },
   {
    "path": "g12-general/haykal-enrichment/index.html",
@@ -7238,7 +7238,7 @@
   {
    "path": "g12-general/haykal-5/index.html",
    "src": "site/g12-general/haykal-5/index.html",
-   "sha256": "cf104b209697540f6fa7afb14da584ed32db99dca47ad11591ca0943b9a91ece"
+   "sha256": "0574bafc5d939ca379e711d591df2adc76c620335a575a0966febd809f855ef2"
   },
   {
    "path": "g12-general/haykal-5-written/index.html",
