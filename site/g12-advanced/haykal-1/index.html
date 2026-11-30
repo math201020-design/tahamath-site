@@ -180,6 +180,12 @@ math-field.mf.wrongin { border-color: var(--bad); background: var(--bad-bg); }
 .rv-a.v{background:#1F3A5F;color:#fff;border-color:#1F3A5F}
 .rv-ok{color:#1E8449;font-weight:700;margin-inline-start:6px}
 </style>
+<style id="print-opt-flow">/* «اطبع الأسئلة»: الخيار العريض ينزل إلى سطر مستقل بحسب عرض الورقة الفعلي */
+body #tmn-print div.tp-o:not(:has(img)){display:flex;flex-wrap:wrap}
+body #tmn-print div.tp-o:not(:has(img))>div{flex:1 1 calc(50% - 9px);min-width:fit-content}
+body #tmn-print div.tp-o:not(:has(img))>div>b+span{flex:1 1 auto}
+body #tmn-print div.tp-o:not(:has(img))>div>b+span[dir=ltr]{flex:0 1 auto}
+@media print{#tmn-print .tp-ft{break-before:avoid;page-break-before:avoid}}</style>
 </head>
 <body>
 <header class="band">
