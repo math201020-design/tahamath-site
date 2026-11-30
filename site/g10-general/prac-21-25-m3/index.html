@@ -350,6 +350,7 @@ function refreshScore() {
   D.W.forEach(q => { const g = r.pq[q.n][0], fb = document.getElementById('fb' + q.n); if (!fb) return;
     fb.innerHTML = `<div class="fbx ${g === q.mark ? 'ok' : g === 0 ? 'no' : 'half'}">حصلت على <bdi dir="ltr">${wfmt(g)}</bdi> من <bdi dir="ltr">${q.mark}</bdi> في هذا السؤال. راجع الحل التفصيلي أدناه.</div>`
       + (g < q.mark ? wcalm(q) + (q.hint ? `<div class="tip"><b>تذكّر:</b> ${esc(q.hint)}</div>` : '') : ''); });
+  if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise(D.W.map(q => document.getElementById('fb' + q.n)).filter(Boolean)).catch(() => {});
   if ($('#dots')) dots();
 }
 document.addEventListener('change', e => {
