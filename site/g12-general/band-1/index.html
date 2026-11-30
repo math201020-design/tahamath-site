@@ -142,6 +142,12 @@ footer { text-align: center; color: var(--grey); font-size: 12px; margin-top: 30
 .dot:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="46091ee5-1dc4-4200-818d-6b6634c7f58b" data-domains="tahamath.com,www.tahamath.com"></script>
+<style id="print-opt-flow">/* «اطبع الأسئلة»: الخيار العريض ينزل إلى سطر مستقل بحسب عرض الورقة الفعلي */
+body #tmn-print div.tp-o:not(:has(img)){display:flex;flex-wrap:wrap}
+body #tmn-print div.tp-o:not(:has(img))>div{flex:1 1 calc(50% - 9px);min-width:fit-content}
+body #tmn-print div.tp-o:not(:has(img))>div>b+span{flex:1 1 auto}
+body #tmn-print div.tp-o:not(:has(img))>div>b+span[dir=ltr]{flex:0 1 auto}
+@media print{#tmn-print .tp-ft{break-before:avoid;page-break-before:avoid}}</style>
 </head>
 <body>
 <header class="top">
