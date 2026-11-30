@@ -468,5 +468,19 @@ function fix(){
 window.addEventListener('beforeprint',fix);
 })();
 </script>
+<script id="print-stem">
+(function(){if(window.__prStem||!window.MutationObserver)return;window.__prStem=1;
+/* «اطبع الأسئلة»: نص السؤال الذي فيه وحدة عربية داخل معادلة (سم، كم، م) يُرتَّب كما على الشاشة،
+   فلا تُطبع حروف الوحدة مقلوبة. معالجة داخل الصفحة إلى أن يُصلَح /nav.js المشترك. */
+var HAS=/\\text\{[^{}]*[\u0600-\u06ff]/;
+/* العدد ووحدته (وأسّها) لا ينفصلان آخر السطر */
+var KEEP=/\\\((?:(?!\\\))[\s\S])*\\\)<span class="ar">[^<]*<\/span>(?:\\\(\^(?:(?!\\\))[\s\S])*\\\))?/g;
+function fix(box){if(typeof stemH!=='function')return;
+ var s=box.querySelectorAll('.tp-s');
+ for(var i=0;i<s.length;i++){var e=s[i];if(!e.firstElementChild&&HAS.test(e.textContent))e.innerHTML=stemH(e.textContent).replace(KEEP,'<span style="white-space:nowrap">$&</span>');}}
+var mo=new MutationObserver(function(){var b=document.getElementById('tmn-print');if(b&&b.firstChild){mo.disconnect();fix(b);}});
+mo.observe(document.body,{childList:true,subtree:false});
+})();
+</script>
 </body>
 </html>

@@ -433,5 +433,17 @@ function fix(){
 window.addEventListener('beforeprint',fix);
 })();
 </script>
+<script id="print-wrap">
+(function(){if(window.__prWrap||!window.MutationObserver)return;window.__prWrap=1;
+/* «اطبع الأسئلة»: الخيار الإنجليزي الطويل المكتوب كله داخل \text{} يُطبع نصاً يلتف على أسطر فلا يُقص.
+   معالجة داخل الصفحة إلى أن يُصلَح /nav.js المشترك. */
+var RE=/^\\\(\\displaystyle \\text\{([^{}\\$\u0600-\u06ff]{46,})\}\\\)$/;
+function fix(box){var s=box.querySelectorAll('.tp-o > div > span');
+ for(var i=0;i<s.length;i++){var m=RE.exec(s[i].textContent);if(!m||s[i].firstElementChild)continue;
+  s[i].textContent=m[1];s[i].parentNode.parentNode.style.gridTemplateColumns='minmax(0,1fr)';}}
+var mo=new MutationObserver(function(){var b=document.getElementById('tmn-print');if(b&&b.firstChild){mo.disconnect();fix(b);}});
+mo.observe(document.body,{childList:true,subtree:false});
+})();
+</script>
 </body>
 </html>
