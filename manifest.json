@@ -4433,22 +4433,22 @@
   {
    "path": "g11-general-bridge/prac-11-15-m1/index.html",
    "src": "site/g11-general-bridge/prac-11-15-m1/index.html",
-   "sha256": "56876eaeed21d9ac5ad03ea9fa58a8717f62128ca419559f995939f17a1e3f0f"
+   "sha256": "0c31c884ea1f51ebe01ebca5ce3cc42ff81d88f6588eb353f40536efcec82178"
   },
   {
    "path": "g11-general-bridge/prac-11-15-m2/index.html",
    "src": "site/g11-general-bridge/prac-11-15-m2/index.html",
-   "sha256": "60c80c17650cf825c1c7420b17f50049658bf4228085d713c991db84b2181f1c"
+   "sha256": "f85e8619a8e514918d2fb99addedf909da0049b4ac348b8b85b0560aac1443ca"
   },
   {
    "path": "g11-general-bridge/prac-11-15-m3/index.html",
    "src": "site/g11-general-bridge/prac-11-15-m3/index.html",
-   "sha256": "4c0336562a6bf4f2810d13e8d9d550c2ea6dad26a0b14577afcdf8c29027c021"
+   "sha256": "b12935f7386fb84f2806eb1750bbbcb8e6f4d144b5b7268802b7dfecdc712851"
   },
   {
    "path": "g11-general-bridge/prac-11-15-m4/index.html",
    "src": "site/g11-general-bridge/prac-11-15-m4/index.html",
-   "sha256": "8cb2cea44b910c6aa962305a4474b3ccdb1d947248202fe37d13e3f1899d942c"
+   "sha256": "20982c733c0b24fa45b44e0bdf18f60ad64f79c5a17017b7a6796c79372adfae"
   },
   {
    "path": "g11-general-bridge/prac-16-20-m1/index.html",
@@ -4473,22 +4473,22 @@
   {
    "path": "g11-general-bridge/prac-21-26-m1/index.html",
    "src": "site/g11-general-bridge/prac-21-26-m1/index.html",
-   "sha256": "1d2dc4336bc7b33a0547af273d336895d63dadae2bcae455f2ef03886a76d005"
+   "sha256": "ec60760e77d2f9653180e5150ca13694d0274b328476f8809d32195f248b6958"
   },
   {
    "path": "g11-general-bridge/prac-21-26-m2/index.html",
    "src": "site/g11-general-bridge/prac-21-26-m2/index.html",
-   "sha256": "82ca91e160980c95cec4937b7320016d16a1e9a6d6d62b2d53ceb3bd978807d5"
+   "sha256": "457a3b3743a528a5212467ddf0b9e759c3b95f9d35fe851a41a33cb0f0636e2d"
   },
   {
    "path": "g11-general-bridge/prac-21-26-m3/index.html",
    "src": "site/g11-general-bridge/prac-21-26-m3/index.html",
-   "sha256": "e0ecaa9235004753d7c8a3efd0e0f786f051b8af6bda946ced0148fae442ae8e"
+   "sha256": "0ed326b8412936e0d9ad9723ff0e3a12b5fcbf4721f064b67e32d4f09726cc15"
   },
   {
    "path": "g11-general-bridge/prac-21-26-m4/index.html",
    "src": "site/g11-general-bridge/prac-21-26-m4/index.html",
-   "sha256": "139f410b0819e3a14efd15cb3f1022c33f13f5c4298f95dda3200422368044c2"
+   "sha256": "feb4c66e4b4a3e6aebfdd09f1a0f940fb5dbfca776b126608f3fc649d2c13b0e"
   },
   {
    "path": "g11-general-bridge/prac-6-10-m1/index.html",
@@ -5853,7 +5853,7 @@
   {
    "path": "g10-general/haykal-4/index.html",
    "src": "site/g10-general/haykal-4/index.html",
-   "sha256": "b70a1fa4b3f9eca67f41534afd70fbfb68c24350585f430c932ecc44bcd28b8b"
+   "sha256": "6186001b5fee07335b2e10ded1ef58fc1756c31e0ab824abedd3e9fa75f46283"
   },
   {
    "path": "g10-general/band-13/index.html",
@@ -5868,7 +5868,7 @@
   {
    "path": "g10-general/prac-16-20-m2/index.html",
    "src": "site/g10-general/prac-16-20-m2/index.html",
-   "sha256": "ab783ef8cb997faa62c41e831512250e13c65f0dd723f83d5048515cf0c10d1c"
+   "sha256": "f70377c6770d57c1383ce33db1acd05013f0804ea09e9df044fc602ed4275843"
   },
   {
    "path": "g10-general/haykal-2-written/index.html",
@@ -5893,7 +5893,7 @@
   {
    "path": "g10-general/prac-16-20-m4/index.html",
    "src": "site/g10-general/prac-16-20-m4/index.html",
-   "sha256": "b9d21eb4ea64cbb48f59d7d674b4cc2c36864966a7d479c764c2c062968391d4"
+   "sha256": "f46bbd508f512a1b372637d89a2b97292182aa88580dd5425080a34107b93050"
   },
   {
    "path": "g10-general/prac-21-25-m2/index.html",
@@ -5938,7 +5938,7 @@
   {
    "path": "g10-general/prac-16-20-m1/index.html",
    "src": "site/g10-general/prac-16-20-m1/index.html",
-   "sha256": "281fdffe3a96cf20f32ac644b1fb63e8143fb3a65a5e37aea4abcb29fca43f4f"
+   "sha256": "0bc93cf0486b9a1b16ff69affebf83be019e8b67527faea1ebcdff44ae43164c"
   },
   {
    "path": "g10-general/haykal-1-written/index.html",
@@ -6028,7 +6028,7 @@
   {
    "path": "g10-general/prac-16-20-m3/index.html",
    "src": "site/g10-general/prac-16-20-m3/index.html",
-   "sha256": "eb3b90b80400e012dccb5c8470085ba6f2038aed202aa0db15e04791583cbdfc"
+   "sha256": "0564cff7ec00d6bc0f1f375e301d7f6deb805295f76579c07f79067502941fe0"
   },
   {
    "path": "g10-general/band-14/index.html",
