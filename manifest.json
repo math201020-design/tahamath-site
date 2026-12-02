@@ -7206,6 +7206,11 @@
    "sha256": "b9f67bb9a9f20b399945b50857c3dfcf74eee5f21c3133f2c78381e8b676a899"
   },
   {
+   "path": "g12-advanced/test-3-3/index.html",
+   "src": "site/g12-advanced/test-3-3/index.html",
+   "sha256": "a5f1a86e690b56d567e175d2bd2514988450841dea1749dbb0a8528d3407e316"
+  },
+  {
    "path": "g12-general/haykal-enrichment/index.html",
    "src": "site/g12-general/haykal-enrichment/index.html",
    "sha256": "2726805bf643690833faf06b00bb85daaa9d32b4e4d22e3cdd7c69762b67e035"
