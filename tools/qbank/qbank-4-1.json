@@ -204,120 +204,6 @@
   "outcome_code": "MAT.6.04.01.001"
  },
  {
-  "id": "4-1-plan-ticketA-q1",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "التقريب الخطي للدالة f(x) = √x عند x₀ = 4",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س1، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
-  "outcome_code": "MAT.6.04.01.001",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-A"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
-  "id": "4-1-plan-ticketA-q2",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "قيمة ∛8.06 تقريباً باستخدام التقريب الخطي للدالة ∛x عند x₀ = 8",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س2، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
-  "outcome_code": "MAT.6.04.01.001",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-A"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
-  "id": "4-1-plan-ticketA-q3",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "استكمال خطي من جدول (x: 10، 20، 30 ؛ f: 20، 24، 30): قدّر f(13)",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س3، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
-  "outcome_code": "MAT.6.04.01.001",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-A"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
-  "id": "4-1-plan-ticketB-q1",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "لتقريب جذر f(x) = x² − 5 بطريقة نيوتن بتخمين أولي x₀ = 2، قيمة x₁",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س1، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
-  "outcome_code": "MAT.6.04.01.002",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-B"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
-  "id": "4-1-plan-ticketB-q2",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "قانون التكرار في طريقة نيوتن لتقريب جذر f(x) = x² − 7",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س2، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
-  "outcome_code": "MAT.6.04.01.002",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-B"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
-  "id": "4-1-plan-ticketB-q3",
-  "lesson": "4-1",
-  "unit": 4,
-  "text": "لا تنجح طريقة نيوتن للدالة f(x) = x³ − 3x + 1 بتخمين أولي x₀ = 1 لأن f′(1) = 0",
-  "source": "authored",
-  "page": null,
-  "number": null,
-  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س3، مبني على تمارين ص236-237 المذكورة في خطته",
-  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
-  "outcome_code": "MAT.6.04.01.002",
-  "station": null,
-  "used_in": [
-   "plan-4-1-docx",
-   "exit-ticket-4-1-B"
-  ],
-  "haykal_candidate": false,
-  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
- },
- {
   "id": "4-1-plan-bank-q1",
   "lesson": "4-1",
   "unit": 4,
@@ -352,5 +238,107 @@
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-ticket-A1",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "√1.2 بالتقريب الخطي لـ √x عند 1",
+  "source": "book",
+  "page": 236,
+  "number": "1",
+  "source_label": "من الكتاب: ص236، تمرين 1",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-A"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-ticket-A2",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "∛1.2 بالتقريب الخطي لـ ∛(x+1) عند 0",
+  "source": "book",
+  "page": 236,
+  "number": "2",
+  "source_label": "من الكتاب: ص236، تمرين 2",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-A"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-ticket-A3",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "استكمال خطي من جدول (t=5،10،15) عند t=8",
+  "source": "book",
+  "page": 236,
+  "number": "11 (أ)",
+  "source_label": "من الكتاب: ص236، تمرين 11 (أ)",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-A"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-ticket-B1",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "نيوتن لـ x³+3x²−1 عند x₀=1: x₁",
+  "source": "book",
+  "page": 236,
+  "number": "13",
+  "source_label": "من الكتاب: ص236، تمرين 13",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-B"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-ticket-B2",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قانون التكرار لتقريب √11 (f=x²−11)",
+  "source": "book",
+  "page": 236,
+  "number": "25",
+  "source_label": "من الكتاب: ص236، تمرين 25",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-B"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-ticket-B3",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "فشل نيوتن لـ 4x³−7x²+1 عند x₀=0 (f′=0)",
+  "source": "book",
+  "page": 236,
+  "number": "31",
+  "source_label": "من الكتاب: ص236، تمرين 31",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "exit-ticket-4-1-B"
+  ],
+  "haykal_candidate": true
  }
 ]
