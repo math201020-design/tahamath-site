@@ -1,0 +1,197 @@
+[
+ {
+  "id": "4-1-q01",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "إذا كان f(x) = √x فإن L(x) = 2 + (x − 4)/4 هو التقريب الخطي عند x₀ = 4. قدّر √4.2.",
+  "source": "authored",
+  "page": 236,
+  "number": "1",
+  "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 1 و ص237 تمرين 43",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 1,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": false
+ },
+ {
+  "id": "4-1-q02",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّر 2/0.99 باستعمال التقريب الخطي للدالة f(x) = 2/x عند x₀ = 1.",
+  "source": "book",
+  "page": 236,
+  "number": "4",
+  "source_label": "من الكتاب: ص236، تمرين 4",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 1,
+  "used_in": [
+   "activity-4-1",
+   "exit-ticket-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q03",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "طُبّقت طريقة نيوتن على f(x) = x² − 5 بالتخمين الأولي x₀ = 2. أوجد x₁.",
+  "source": "authored",
+  "page": 236,
+  "number": "25",
+  "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 25",
+  "outcome": "تطبيق طريقة نيوتن",
+  "station": 1,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": false
+ },
+ {
+  "id": "4-1-q04",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّر e0.1 باستعمال التقريب الخطي للدالة f(x) = ex عند x₀ = 0.",
+  "source": "authored",
+  "page": 237,
+  "number": "44",
+  "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص237، تمرين 44",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 1,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": false
+ },
+ {
+  "id": "4-1-q05",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّر ∛8.1 باستعمال التقريب الخطي للدالة f(x) = ∛x عند x₀ = 8 (قرّب إلى 4 منازل عشرية).",
+  "source": "authored",
+  "page": 236,
+  "number": "2",
+  "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 2",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 2,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": false
+ },
+ {
+  "id": "4-1-q06",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّر sin 3.0 باستعمال التقريب الخطي للدالة f(x) = sin x عند x₀ = π (الزاوية بالراديان).",
+  "source": "book",
+  "page": 236,
+  "number": "6",
+  "source_label": "من الكتاب: ص236، تمرين 6",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 2,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q07",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "طُبّقت طريقة نيوتن على f(x) = x³ − 7 بالتخمين الأولي x₀ = 2. أوجد x₁ (قرّب إلى 4 منازل عشرية).",
+  "source": "authored",
+  "page": 236,
+  "number": "27",
+  "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 27",
+  "outcome": "تطبيق طريقة نيوتن",
+  "station": 2,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": false
+ },
+ {
+  "id": "4-1-q08",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "طُبّقت طريقة نيوتن على f(x) = x³ + 4x² − x − 1 بالتخمين الأولي x₀ = −1. أوجد x₁.",
+  "source": "book",
+  "page": 236,
+  "number": "14",
+  "source_label": "من الكتاب: ص236، تمرين 14",
+  "outcome": "تطبيق طريقة نيوتن",
+  "station": 2,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q09",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "طُبّقت طريقة نيوتن على f(x) = 4x³ − 7x² + 1 بالتخمين الأولي x₀ = 1. ما نتيجة تطبيق الطريقة في هذه الحالة؟",
+  "source": "book",
+  "page": 236,
+  "number": "32",
+  "source_label": "من الكتاب: ص236، تمرين 32",
+  "outcome": "حالات فشل طريقة نيوتن",
+  "station": 3,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q10",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّر ∜16.08 باستعمال التقريب الخطي للدالة f(x) = ∜x عند x₀ = 16.",
+  "source": "book",
+  "page": 236,
+  "number": "7b",
+  "source_label": "من الكتاب: ص236، تمرين 7 (ب)",
+  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "station": 3,
+  "used_in": [
+   "activity-4-1",
+   "exit-ticket-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q11",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "طُبّقت طريقة نيوتن على f(x) = x² − 11 بالتخمين الأولي x₀ = 3. أوجد x₁.",
+  "source": "book",
+  "page": 236,
+  "number": "25",
+  "source_label": "من الكتاب: ص236، تمرين 25",
+  "outcome": "تطبيق طريقة نيوتن",
+  "station": 3,
+  "used_in": [
+   "activity-4-1",
+   "exit-ticket-4-1"
+  ],
+  "haykal_candidate": true
+ },
+ {
+  "id": "4-1-q12",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قدّرنا √5 بالتقريب الخطي للدالة √x عند x₀ = 4 فكان L(5) = 2.25. هل هذا التقدير أكبر أم أصغر من القيمة الحقيقية؟",
+  "source": "book",
+  "page": 237,
+  "number": "43",
+  "source_label": "من الكتاب: ص237، تمرين 43 (عند x = 1)",
+  "outcome": "مقارنة التقريب بالقيمة الدقيقة (التقعّر)",
+  "station": 3,
+  "used_in": [
+   "activity-4-1"
+  ],
+  "haykal_candidate": true
+ }
+]

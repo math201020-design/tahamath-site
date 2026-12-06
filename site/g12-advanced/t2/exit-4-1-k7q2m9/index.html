@@ -26,7 +26,7 @@ header h1{margin:0;font-size:1.25rem;color:var(--gl)}header p{margin:2px 0 0;fon
 .sol ol{margin:6px 0 0;padding-right:20px}.stars{font-size:1.3rem;color:var(--g);letter-spacing:2px}
 .fb{margin-top:8px;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
 footer{text-align:center;font-size:.8rem;color:#7a6a58;padding:16px}
-</style></head><body>
+.src{font-size:12px;color:#7a6a55;margin:-6px 0 10px}</style></head><body>
 <header><h1>أكاديمية طه للرياضيات</h1><p>الصف الثاني عشر المتقدم • تذكرة الخروج • الدرس 4-1</p></header>
 <div class="wrap">
 <div class="bar"><div class="row"><span id="stat">المحطة 1 من 3</span><span>الإتقان: <b id="pct">0%</b> (الهدف 80%)</span><span class="stars" id="stars"></span></div>
@@ -36,7 +36,7 @@ footer{text-align:center;font-size:.8rem;color:#7a6a58;padding:16px}
 <footer>رابط خاص بطلبة الأستاذ؛ لا تشاركه</footer>
 </div>
 <script>
-var L=[{n:'تذكرة الخروج',q:[{t:'قدّر <span class="m">2/0.99</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = 2/x</span> عند <span class="m">x₀ = 1</span>.',o:['2.02','1.98','2.01','2.2'],a:0,h:'<span class="m">f′(x) = −2/x²</span>، إذن <span class="m">f′(1) = −2</span>.',s:['<span class="m">f(1) = 2</span> و<span class="m">f′(1) = −2</span>','<span class="m">L(x) = 2 − 2(x − 1)</span>','<span class="m">L(0.99) = 2 − 2(−0.01) = 2.02</span>']},{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x² − 11</span> بالتخمين الأولي <span class="m">x₀ = 3</span>. أوجد <span class="m">x₁</span>.',o:['10/3','8/3','7/2','11/3'],a:0,h:'<span class="m">f(3) = −2</span> و<span class="m">f′(3) = 6</span>.',s:['<span class="m">x₁ = 3 − (−2)/6 = 3 + 1/3 = 10/3</span>']},{t:'قدّر <span class="m">∜16.08</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = ∜x</span> عند <span class="m">x₀ = 16</span>.',o:['2.0025','2.005','2.02','1.9975'],a:0,h:'<span class="m">f′(x) = 1/(4·∜x³)</span>، وقيمتها عند <span class="m">x = 16</span> تساوي <span class="m">1/32</span>.',s:['<span class="m">L(x) = 2 + (x − 16)/32</span>','<span class="m">L(16.08) = 2 + 0.08/32 = 2.0025</span>']}]}];
+var L=[{n:'تذكرة الخروج',q:[{r:'من الكتاب: ص236، تمرين 4',t:'قدّر <span class="m">2/0.99</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = 2/x</span> عند <span class="m">x₀ = 1</span>.',o:['2.02','1.98','2.01','2.2'],a:0,h:'<span class="m">f′(x) = −2/x²</span>، إذن <span class="m">f′(1) = −2</span>.',s:['<span class="m">f(1) = 2</span> و<span class="m">f′(1) = −2</span>','<span class="m">L(x) = 2 − 2(x − 1)</span>','<span class="m">L(0.99) = 2 − 2(−0.01) = 2.02</span>']},{r:'من الكتاب: ص236، تمرين 25',t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x² − 11</span> بالتخمين الأولي <span class="m">x₀ = 3</span>. أوجد <span class="m">x₁</span>.',o:['10/3','8/3','7/2','11/3'],a:0,h:'<span class="m">f(3) = −2</span> و<span class="m">f′(3) = 6</span>.',s:['<span class="m">x₁ = 3 − (−2)/6 = 3 + 1/3 = 10/3</span>']},{r:'من الكتاب: ص236، تمرين 7 (ب)',t:'قدّر <span class="m">∜16.08</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = ∜x</span> عند <span class="m">x₀ = 16</span>.',o:['2.0025','2.005','2.02','1.9975'],a:0,h:'<span class="m">f′(x) = 1/(4·∜x³)</span>، وقيمتها عند <span class="m">x = 16</span> تساوي <span class="m">1/32</span>.',s:['<span class="m">L(x) = 2 + (x − 16)/32</span>','<span class="m">L(16.08) = 2 + 0.08/32 = 2.0025</span>']}]}];
 var st={s:0,i:0,right:0,total:0,res:[]};var main=document.getElementById('main');
 function shuf(a){var o=a.map(function(x,k){return{x:x,k:k}});for(var i=o.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=o[i];o[i]=o[j];o[j]=t}return o}
 function head(){document.getElementById('stat').textContent='السؤال '+(st.i+1)+' من '+L[st.s].q.length;
@@ -50,7 +50,7 @@ function fr(t){return t.replace(FR,function(m,a,b){return'<span class="fr"><i>'+
 function fm(h){return h.replace(/<span class="m">([\s\S]*?)<\/span>/g,function(m,x){return'<span class="m">'+fr(x)+'</span>'})}
 function fx(h){h=fm(h);return h.replace(/([√∛∜])(\d+(?:\.\d+)?|[a-z]³?²?)/g,'<span class="rad">$1<span class="ov">$2</span></span>')}
 function show(){head();var q=L[st.s].q[st.i];var o=shuf(q.o.map(function(t,k){return t}));var c=document.createElement('div');c.className='card';
-var h='<p class="q">'+q.t+'</p>';o.forEach(function(e,n){h+='<button class="opt" data-k="'+n+'"><bdi dir="'+(/[\u0600-\u06FF]/.test(e.x)?'rtl':'ltr')+'">'+(/[\u0600-\u06FF]/.test(e.x)?e.x:'<span class="m">'+e.x+'</span>')+'</bdi></button>'});
+var h='<p class="q">'+q.t+'</p><div class="src">'+q.r+'</div>';o.forEach(function(e,n){h+='<button class="opt" data-k="'+n+'"><bdi dir="'+(/[\u0600-\u06FF]/.test(e.x)?'rtl':'ltr')+'">'+(/[\u0600-\u06FF]/.test(e.x)?e.x:'<span class="m">'+e.x+'</span>')+'</bdi></button>'});
 h+='<div><button class="btn alt" id="hb">تلميح</button></div><div class="hint" id="hint">'+q.h+'</div><div class="fb" id="fb"></div><div class="sol" id="sol"><b>الحل بالخطوات:</b><ol>'+q.s.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ol></div><div id="nx"></div>';
 c.innerHTML=fx(h);main.innerHTML='';main.appendChild(c);
 c.querySelector('#hb').onclick=function(){c.querySelector('#hint').style.display='block'};
