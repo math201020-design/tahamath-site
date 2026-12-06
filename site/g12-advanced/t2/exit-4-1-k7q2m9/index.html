@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تذكرة الخروج 4-1 | أكاديمية طه للرياضيات</title><meta name="robots" content="noindex,nofollow">
+<style>
+:root{--m:#6E1E30;--md:#3A0E18;--g:#D4A843;--gl:#F0CD78;--bg:#FBF6EE;--ink:#2A0A12;--ok:#1F7A44;--no:#C62828}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+header{background:radial-gradient(circle at 50% 0,var(--m),var(--md));color:#fff;padding:18px 16px 14px;text-align:center;border-bottom:4px solid var(--g)}
+header h1{margin:0;font-size:1.25rem;color:var(--gl)}header p{margin:2px 0 0;font-size:.9rem;opacity:.9}
+.wrap{max-width:720px;margin:0 auto;padding:12px}
+.bar{background:#fff;border:1px solid #e6d9c0;border-radius:12px;padding:8px 12px;margin:10px 0;box-shadow:0 2px 6px #0001}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.9rem;flex-wrap:wrap}
+.track{height:12px;background:#eee;border-radius:8px;position:relative;margin-top:6px;overflow:visible}
+.fill{height:100%;background:linear-gradient(90deg,var(--g),var(--ok));border-radius:8px;width:0;transition:width .4s}
+.goal{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--m);left:20%;right:auto}.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 2px;line-height:1.25;text-align:center}.fr>i{font-style:normal;padding:0 3px}.fr>i:first-child{border-bottom:1.5px solid currentColor}
+.stations{display:flex;gap:6px;margin:8px 0}
+.st{flex:1;text-align:center;padding:6px 2px;border-radius:10px;background:#fff;border:2px solid #e6d9c0;font-size:.85rem}
+.st.on{border-color:var(--m);background:#fff3f5;font-weight:700}.st.done{border-color:var(--ok);background:#effaf3}
+.card{background:#fff;border:1px solid #e6d9c0;border-radius:14px;padding:14px;margin:10px 0;box-shadow:0 2px 8px #0001}
+.q{font-size:1.05rem;margin:0 0 10px}.rad{white-space:nowrap}.ov{border-top:1.6px solid currentColor;padding:0 2px 0 1px;margin-right:0;line-height:1.2;display:inline-block}.m{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:"Cambria Math","STIX Two Math",Georgia,serif}
+.opt{display:block;width:100%;text-align:right;background:#fff;border:2px solid #e0d2b8;border-radius:12px;padding:10px 12px;margin:7px 0;font:inherit;cursor:pointer;min-height:46px}
+.opt,.opt[disabled]{color:var(--ink);opacity:1}.opt:hover{border-color:var(--g)}.opt.good{border-color:var(--ok);background:#effaf3}.opt.bad{border-color:var(--no);background:#fdeeee}
+.btn{background:var(--m);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;cursor:pointer;margin:4px 0 0 6px}
+.btn.alt{background:#fff;color:var(--m);border:2px solid var(--m)}.btn[disabled]{opacity:.45;cursor:default}
+.hint,.sol{display:none;margin-top:10px;padding:10px;border-radius:10px}.hint{background:#fff7dd;border:1px dashed var(--g)}.sol{background:#f4f7fb;border:1px solid #c9d6ea}
+.sol ol{margin:6px 0 0;padding-right:20px}.stars{font-size:1.3rem;color:var(--g);letter-spacing:2px}
+.fb{margin-top:8px;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+footer{text-align:center;font-size:.8rem;color:#7a6a58;padding:16px}
+</style></head><body>
+<header><h1>أكاديمية طه للرياضيات</h1><p>الصف الثاني عشر المتقدم • تذكرة الخروج • الدرس 4-1</p></header>
+<div class="wrap">
+<div class="bar"><div class="row"><span id="stat">المحطة 1 من 3</span><span>الإتقان: <b id="pct">0%</b> (الهدف 80%)</span><span class="stars" id="stars"></span></div>
+<div class="track"><div class="fill" id="fill"></div><div class="goal" title="هدف الإتقان 80%"></div></div></div>
+
+<div id="main"></div>
+<footer>رابط خاص بطلبة الأستاذ؛ لا تشاركه</footer>
+</div>
+<script>
+var L=[{n:'تذكرة الخروج',q:[{t:'إذا كان <span class="m">f(x) = √x</span> فإن <span class="m">L(x) = 2 + (x − 4)/4</span> هو التقريب الخطي عند <span class="m">x₀ = 4</span>. قدّر <span class="m">√4.2</span>.',o:['2.05','2.2','2.025','1.95'],a:0,h:'عوّض <span class="m">x = 4.2</span> في <span class="m">L(x)</span>.',s:['<span class="m">x − 4 = 0.2</span>','<span class="m">L(4.2) = 2 + 0.2/4 = 2.05</span>']},{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x² − 5</span> بالتخمين الأولي <span class="m">x₀ = 2</span>. أوجد <span class="m">x₁</span>.',o:['2.25','1.75','2.5','0.75'],a:0,h:'<span class="m">x₁ = x₀ − f(x₀)/f′(x₀)</span>',s:['<span class="m">f(2) = −1</span> و<span class="m">f′(2) = 4</span>','<span class="m">x₁ = 2 − (−1)/4 = 2.25</span>']},{t:'قدّرنا <span class="m">√5</span> بالتقريب الخطي للدالة <span class="m">√x</span> عند <span class="m">x₀ = 4</span> فكان <span class="m">L(5) = 2.25</span>. هل هذا التقدير أكبر أم أصغر من القيمة الحقيقية؟',o:['أكبر، لأن المنحنى مقعّر للأسفل فيقع تحت مماسه','أصغر، لأن المنحنى مقعّر للأسفل فيقع فوق مماسه','أكبر، لأن المماس دائماً تحت المنحنى','يساوي القيمة الحقيقية'],a:0,h:'فكّر في تقعّر منحنى <span class="m">y = √x</span>: هل يقع المنحنى فوق مماسه أم تحته؟',s:['<span class="m">√5 ≈ 2.236 &lt; 2.25</span>','منحنى الجذر مقعّر للأسفل، فالمماس يقع فوقه، فيكون التقدير أكبر.']}]}];
+var st={s:0,i:0,right:0,total:0,res:[]};var main=document.getElementById('main');
+function shuf(a){var o=a.map(function(x,k){return{x:x,k:k}});for(var i=o.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=o[i];o[i]=o[j];o[j]=t}return o}
+function head(){document.getElementById('stat').textContent='السؤال '+(st.i+1)+' من '+L[st.s].q.length;
+var all=L.reduce(function(a,b){return a+b.q.length},0);var p=Math.round(100*st.right/all);document.getElementById('pct').textContent=p+'%';document.getElementById('fill').style.width=p+'%';
+document.getElementById('stars').textContent=new Array(Math.min(5,Math.floor(st.right/2))+1).join('★');
+}
+var G='[\\w.π′₀₁₂²³√∛·]';
+var FR=new RegExp('(\\([^()]*\\)|'+G+'+(?:\\([^()]*\\))?)\\/(\\([^()]*\\)|'+G+'+(?:\\([^()]*\\))?)','g');
+function un(t){return /^\([^()]*\)$/.test(t)?t.slice(1,-1):t}
+function fr(t){return t.replace(FR,function(m,a,b){return'<span class="fr"><i>'+un(a)+'</i><i>'+un(b)+'</i></span>'})}
+function fm(h){return h.replace(/<span class="m">([\s\S]*?)<\/span>/g,function(m,x){return'<span class="m">'+fr(x)+'</span>'})}
+function fx(h){h=fm(h);return h.replace(/([√∛∜])(\d+(?:\.\d+)?|[a-z]³?²?)/g,'<span class="rad">$1<span class="ov">$2</span></span>')}
+function show(){head();var q=L[st.s].q[st.i];var o=shuf(q.o.map(function(t,k){return t}));var c=document.createElement('div');c.className='card';
+var h='<p class="q">'+q.t+'</p>';o.forEach(function(e,n){h+='<button class="opt" data-k="'+n+'"><bdi dir="'+(/[\u0600-\u06FF]/.test(e.x)?'rtl':'ltr')+'">'+(/[\u0600-\u06FF]/.test(e.x)?e.x:'<span class="m">'+e.x+'</span>')+'</bdi></button>'});
+h+='<div><button class="btn alt" id="hb">تلميح</button></div><div class="hint" id="hint">'+q.h+'</div><div class="fb" id="fb"></div><div class="sol" id="sol"><b>الحل بالخطوات:</b><ol>'+q.s.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ol></div><div id="nx"></div>';
+c.innerHTML=fx(h);main.innerHTML='';main.appendChild(c);
+c.querySelector('#hb').onclick=function(){c.querySelector('#hint').style.display='block'};
+c.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){var k=+b.dataset.k,good=o[k].k===q.a;st.total++;if(good)st.right++;st.res.push(good?1:0);
+c.querySelectorAll('.opt').forEach(function(x){x.disabled=true;if(o[+x.dataset.k].k===q.a)x.classList.add('good')});if(!good)b.classList.add('bad');
+var fb=c.querySelector('#fb');fb.className='fb '+(good?'ok':'no');fb.textContent=good?'إجابة صحيحة ✓':'إجابة غير صحيحة، راجع الحل أدناه';c.querySelector('#sol').style.display='block';
+var last=st.i==L[st.s].q.length-1&&st.s==L.length-1;var nb=document.createElement('button');nb.className='btn';nb.textContent=last?'عرض النتيجة':'التالي';nb.onclick=next;c.querySelector('#nx').appendChild(nb);head()}})}
+function next(){st.i++;if(st.i>=L[st.s].q.length){st.s++;st.i=0}if(st.s>=L.length)return end();show()}
+var PRIV='https://script.google.com/macros/s/AKfycbxoHBvhJXNl0pK1qb5Oc9voaSF-eJuKdRHFgp0595hmfBac_JXMUGiITxvb8MFMkLDYwA/exec',ID={};
+function esc(t){return String(t).replace(/[<>&"]/g,'')}
+function idForm(){main.innerHTML='<div class="card"><h2>قبل أن تبدأ</h2><p>اكتب اسمك الأول ورقمك كما في سجل المدرسة، واختر شعبتك، واكتب رمز الشعبة الذي أعطاك إياه معلمك.</p><input id="nm" maxlength="30" placeholder="الاسم الأول كما في سجل المدرسة" style="width:100%;font:inherit;padding:10px;margin:4px 0;border:2px solid #e0d2b8;border-radius:10px"><select id="cl" style="width:100%;font:inherit;padding:10px;margin:4px 0;border:2px solid #e0d2b8;border-radius:10px;background:#fff"><option value="">اختر شعبتك</option><option>12BB</option><option>12BC</option><option>12BF</option></select><input id="cd" maxlength="12" autocomplete="off" placeholder="رمز الشعبة" style="width:100%;font:inherit;padding:10px;margin:4px 0;border:2px solid #e0d2b8;border-radius:10px;direction:ltr;text-align:right"><div id="im" class="fb no"></div><button class="btn" id="go">ابدأ التذكرة</button></div>'}
+document.addEventListener('click',function(e){if(e.target.id!=='go')return;var n=document.getElementById('nm').value.trim(),c=document.getElementById('cl').value,k=document.getElementById('cd').value.trim().toUpperCase(),m=document.getElementById('im');
+if(!n||!c||!k){m.textContent='أكمل الحقول الثلاثة.';return}ID={name:n,cls:c,code:k};show()});
+function end(){st.s=L.length-1;head();document.getElementById('stat').textContent='انتهت التذكرة';var p=Math.round(100*st.right/st.total);
+main.innerHTML='<div class="card"><h2>جارٍ إرسال نتيجتك…</h2></div>';
+var u=PRIV+'?name='+encodeURIComponent(ID.name)+'&cls='+encodeURIComponent(ID.cls)+'&code='+encodeURIComponent(ID.code)+'&lesson=4-1&outcome='+encodeURIComponent('التقريب الخطي ونيوتن')+'&score='+st.right+'&total='+st.total+'&answers='+encodeURIComponent(st.res.join(','));
+fetch(u).then(function(r){return r.text()}).then(function(t){var ok=/✓/.test(t);main.innerHTML='<div class="card"><h2>'+(ok?'وصلت نتيجتك ✓':'لم تصل نتيجتك')+'</h2><p>نتيجتك: '+st.right+' من '+st.total+' ('+p+'%).</p><p>'+(ok?'يمكنك إغلاق الصفحة.':'راجع الرمز أو الشعبة ثم أعد المحاولة: '+esc(t))+'</p>'+(ok?'':'<button class="btn" onclick="location.reload()">إعادة المحاولة</button>')+'</div>'}).catch(function(){main.innerHTML='<div class="card"><h2>تعذّر الإرسال</h2><p>تحقق من الاتصال ثم أعد المحاولة.</p><button class="btn" onclick="location.reload()">إعادة المحاولة</button></div>'})}
+idForm();
+</script></body></html>
