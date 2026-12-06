@@ -8,12 +8,13 @@
   "page": 236,
   "number": "1",
   "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 1 و ص237 تمرين 43",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 1,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": false
+  "haykal_candidate": false,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q02",
@@ -24,13 +25,14 @@
   "page": 236,
   "number": "4",
   "source_label": "من الكتاب: ص236، تمرين 4",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 1,
   "used_in": [
    "activity-4-1",
    "exit-ticket-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q03",
@@ -41,12 +43,13 @@
   "page": 236,
   "number": "25",
   "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 25",
-  "outcome": "تطبيق طريقة نيوتن",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 1,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": false
+  "haykal_candidate": false,
+  "outcome_code": "MAT.6.04.01.002"
  },
  {
   "id": "4-1-q04",
@@ -57,12 +60,13 @@
   "page": 237,
   "number": "44",
   "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص237، تمرين 44",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 1,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": false
+  "haykal_candidate": false,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q05",
@@ -73,12 +77,13 @@
   "page": 236,
   "number": "2",
   "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 2",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 2,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": false
+  "haykal_candidate": false,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q06",
@@ -89,12 +94,13 @@
   "page": 236,
   "number": "6",
   "source_label": "من الكتاب: ص236، تمرين 6",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 2,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q07",
@@ -105,12 +111,13 @@
   "page": 236,
   "number": "27",
   "source_label": "مؤلَّف، مشابه لتمرين الكتاب: ص236، تمرين 27",
-  "outcome": "تطبيق طريقة نيوتن",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 2,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": false
+  "haykal_candidate": false,
+  "outcome_code": "MAT.6.04.01.002"
  },
  {
   "id": "4-1-q08",
@@ -121,12 +128,13 @@
   "page": 236,
   "number": "14",
   "source_label": "من الكتاب: ص236، تمرين 14",
-  "outcome": "تطبيق طريقة نيوتن",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 2,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.002"
  },
  {
   "id": "4-1-q09",
@@ -137,12 +145,13 @@
   "page": 236,
   "number": "32",
   "source_label": "من الكتاب: ص236، تمرين 32",
-  "outcome": "حالات فشل طريقة نيوتن",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 3,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.002"
  },
  {
   "id": "4-1-q10",
@@ -153,13 +162,14 @@
   "page": 236,
   "number": "7b",
   "source_label": "من الكتاب: ص236، تمرين 7 (ب)",
-  "outcome": "تقدير قيمة بالتقريب الخطي",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 3,
   "used_in": [
    "activity-4-1",
    "exit-ticket-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.001"
  },
  {
   "id": "4-1-q11",
@@ -170,13 +180,14 @@
   "page": 236,
   "number": "25",
   "source_label": "من الكتاب: ص236، تمرين 25",
-  "outcome": "تطبيق طريقة نيوتن",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 3,
   "used_in": [
    "activity-4-1",
    "exit-ticket-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.002"
  },
  {
   "id": "4-1-q12",
@@ -187,11 +198,156 @@
   "page": 237,
   "number": "43",
   "source_label": "من الكتاب: ص237، تمرين 43 (عند x = 1)",
-  "outcome": "مقارنة التقريب بالقيمة الدقيقة (التقعّر)",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 3,
   "used_in": [
    "activity-4-1"
   ],
-  "haykal_candidate": true
+  "haykal_candidate": true,
+  "outcome_code": "MAT.6.04.01.001"
+ },
+ {
+  "id": "4-1-plan-ticketA-q1",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "التقريب الخطي للدالة f(x) = √x عند x₀ = 4",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س1، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-ticketA-q2",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قيمة ∛8.06 تقريباً باستخدام التقريب الخطي للدالة ∛x عند x₀ = 8",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س2، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-ticketA-q3",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "استكمال خطي من جدول (x: 10، 20، 30 ؛ f: 20، 24، 30): قدّر f(13)",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة A س3، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-ticketB-q1",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "لتقريب جذر f(x) = x² − 5 بطريقة نيوتن بتخمين أولي x₀ = 2، قيمة x₁",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س1، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-ticketB-q2",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "قانون التكرار في طريقة نيوتن لتقريب جذر f(x) = x² − 7",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س2، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-ticketB-q3",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "لا تنجح طريقة نيوتن للدالة f(x) = x³ − 3x + 1 بتخمين أولي x₀ = 1 لأن f′(1) = 0",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): تذكرة B س3، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-bank-q1",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "للدالة f(x) = √(x+3): أوجد L(x) عند x₀ = 1، واستخدمه لتقدير √4.2، وقارن بالآلة (4 درجات)",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): سؤال بنك 1، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
+  "outcome_code": "MAT.6.04.01.001",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
+ },
+ {
+  "id": "4-1-plan-bank-q2",
+  "lesson": "4-1",
+  "unit": 4,
+  "text": "للدالة f(x) = x³ + x − 1 بتخمين x₀ = 1: اكتب قانون التكرار وأوجد x₁ وx₂ (4 درجات)",
+  "source": "authored",
+  "page": null,
+  "number": null,
+  "source_label": "من ملف خطة الدرس (مشروع 12 متقدم): سؤال بنك 2، مبني على تمارين ص236-237 المذكورة في خطته",
+  "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
+  "outcome_code": "MAT.6.04.01.002",
+  "station": null,
+  "used_in": [
+   "plan-4-1-docx"
+  ],
+  "haykal_candidate": false,
+  "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
  }
 ]

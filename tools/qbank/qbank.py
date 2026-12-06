@@ -11,4 +11,4 @@ for r in rows:
     if x.outcome and x.outcome not in r['outcome']: continue
     if x.used and x.used not in r['used_in']: continue
     if x.haykal and not r['haykal_candidate']: continue
-    print((';'.join([r['id'],r['source_label'],r['outcome'],r['text']]) if x.csv else '%s | %s | %s\n   %s'%(r['id'],r['source_label'],r['outcome'],r['text'])))
+    print((';'.join([r['id'],r['source_label'],r['outcome_code']+' '+r['outcome'],r['text']]) if x.csv else '%s | %s | %s %s\n   %s'%(r['id'],r['source_label'],r['outcome_code'],r['outcome'],r['text'])))
