@@ -1,114 +1,14 @@
 {
  "files": [
   {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2",
-   "sha256": "6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2",
-   "sha256": "90aef64fea9794f232332e907d45810ab268d1a11721340025eba2a2cdb36d5c"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
-   "sha256": "04c730b4292731ccedadd5bd80756124364ae4923895145d9cd7b1f28e443de1"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2",
-   "sha256": "9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2",
-   "sha256": "be6a3b2e37f3ad67aa822a55ce356d28c416331c97530a1ec076c2118240ca2d"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
-   "sha256": "ae2d59f91ecf9f7ed279e4a1fc1a9da8170fb0ce5b9152917a8f759033f5777c"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/noto-kufi-arabic-arabic-700-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/noto-kufi-arabic-arabic-700-normal.woff2",
-   "sha256": "c964525ff0ef5e1005c41f68fcb8937da8bad92cffc51a6464c20cf470b532a5"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/noto-kufi-arabic-arabic-800-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/noto-kufi-arabic-arabic-800-normal.woff2",
-   "sha256": "25eee9d3e8475bf4045b9cdd51a02931ef05bca31b2a797cfb2fcebfc7ff69d7"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/noto-kufi-arabic-latin-700-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/noto-kufi-arabic-latin-700-normal.woff2",
-   "sha256": "d096450fc5f521ae97ce715d616bbfe6a29b65f09fdac114ff2a967477592fac"
-  },
-  {
-   "path": "g12-advanced/t2/fonts/noto-kufi-arabic-latin-800-normal.woff2",
-   "src": "site/g12-advanced/t2/fonts/noto-kufi-arabic-latin-800-normal.woff2",
-   "sha256": "1c7f22e9dbf8d75f1f7179107c203000c50919c67ba78d3972fb3837c2782d7e"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2",
-   "sha256": "6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2",
-   "sha256": "90aef64fea9794f232332e907d45810ab268d1a11721340025eba2a2cdb36d5c"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
-   "sha256": "04c730b4292731ccedadd5bd80756124364ae4923895145d9cd7b1f28e443de1"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2",
-   "sha256": "9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2",
-   "sha256": "be6a3b2e37f3ad67aa822a55ce356d28c416331c97530a1ec076c2118240ca2d"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
-   "sha256": "ae2d59f91ecf9f7ed279e4a1fc1a9da8170fb0ce5b9152917a8f759033f5777c"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/noto-kufi-arabic-arabic-700-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/noto-kufi-arabic-arabic-700-normal.woff2",
-   "sha256": "c964525ff0ef5e1005c41f68fcb8937da8bad92cffc51a6464c20cf470b532a5"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/noto-kufi-arabic-arabic-800-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/noto-kufi-arabic-arabic-800-normal.woff2",
-   "sha256": "25eee9d3e8475bf4045b9cdd51a02931ef05bca31b2a797cfb2fcebfc7ff69d7"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/noto-kufi-arabic-latin-700-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/noto-kufi-arabic-latin-700-normal.woff2",
-   "sha256": "d096450fc5f521ae97ce715d616bbfe6a29b65f09fdac114ff2a967477592fac"
-  },
-  {
-   "path": "g11-advanced/t2/fonts/noto-kufi-arabic-latin-800-normal.woff2",
-   "src": "site/g11-advanced/t2/fonts/noto-kufi-arabic-latin-800-normal.woff2",
-   "sha256": "1c7f22e9dbf8d75f1f7179107c203000c50919c67ba78d3972fb3837c2782d7e"
-  },
-  {
    "path": "g12-advanced/t2/index.html",
    "src": "site/g12-advanced/t2/index.html",
-   "sha256": "fdc8116fdc332713ea2d966a9a54937e7603921b77ffdfa6374ed673bb13570e"
+   "sha256": "912340df23aa2d364a01d5da48bf358b67ade60039422ce7dccec0a64c01263a"
   },
   {
    "path": "g11-advanced/t2/index.html",
    "src": "site/g11-advanced/t2/index.html",
-   "sha256": "ffc5eca4b39245cfb10b384f6a7b32962bddb63098d8339546bef4bc241b568c"
+   "sha256": "ff697e85f32db2d3afbb9a51b2185657076fd6ea3bbb665c91d996cc3dea5115"
   },
   {
    "path": "g11-advanced-bridge/band-1/img/046f25862b16.png",
