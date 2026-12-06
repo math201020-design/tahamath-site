@@ -69,6 +69,17 @@ main{max-width:900px;margin:auto;padding:0 18px 44px}
 .list{gap:14px}
 .row b{font-size:17px}
 }
+
+.tools{margin-top:22px;border-top:1px solid var(--line);padding-top:14px;font-size:15.5px}
+.tools summary{cursor:pointer;font-weight:700;color:var(--m2);min-height:44px;display:flex;align-items:center}
+.tools summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tl{display:grid;gap:8px;margin:6px 0 10px}
+.tl div{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 14px}
+.tools button{font:700 15px/1 "TM Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1.5px solid var(--m2);background:#fff;color:var(--m2);cursor:pointer}
+.tools button:hover,.tools button[aria-pressed=true]{background:var(--m2);color:#fff}
+.tools button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ok{min-height:1.6em;color:#1d6b4a;font-weight:700;margin:4px 0 0}
+body.present .txt h2{font-size:34px}body.present .txt p{font-size:22px}body.present .act{font-size:22px}body.present .top,body.present .back,body.present .tools .tl,body.present .soon{display:none}body.present .hero h1{font-size:clamp(56px,9vw,92px)}
 @media(prefers-reduced-motion:reduce){.hero-art .bar,.hero-art .curve,.card,.row{animation:none}.card{transition:none}}
 </style></head><body>
 <main>
@@ -82,4 +93,14 @@ main{max-width:900px;margin:auto;padding:0 18px 44px}
 <section class="list" aria-label="أنشطة الفصل الثاني"><a class="card feat" style="--i:0" href="/g11-advanced/t2/graph-ellipse/"><div class="art"><svg viewBox="0 0 340 150" aria-hidden="true"><path d="M10 75H330M170 8V142" stroke="#43237F" stroke-opacity=".5" stroke-width="1.2"/><ellipse cx="170" cy="75" rx="130" ry="58" fill="#6A3FB5" fill-opacity=".1" stroke="#6A3FB5" stroke-width="3"/><circle cx="104" cy="75" r="5.5" fill="#C9962B" stroke="#fff" stroke-width="2"/><circle cx="236" cy="75" r="5.5" fill="#C9962B" stroke="#fff" stroke-width="2"/><path d="M104 75L212 24L236 75" fill="none" stroke="#43237F" stroke-width="1.8" stroke-dasharray="6 6"/></svg></div><div class="txt"><h2>القطع الناقص</h2><p>غيّر المحورين والمركز، وشاهد البؤرتين والمعادلة تتغير مباشرة.</p><span class="act">افتح الرسم</span></div></a></section>
 <p class="soon">تُضاف أنشطة الدروس الجديدة هنا مع تقدّمنا في الفصل.</p>
 <nav class="back"><a href="/g11-advanced/">تدريب الفصل الأول</a><a href="/">الصفحة الرئيسية</a></nav>
-</main></body></html>
+<details class="tools"><summary>أدوات للمعلم</summary><div class="tl"><div><span>القطع الناقص</span><button type="button" data-copy="/g11-advanced/t2/graph-ellipse/">نسخ الرابط</button></div><div><span>هذه الصفحة كاملة</span><button type="button" data-copy="">نسخ الرابط</button></div></div><button type="button" id="pm" aria-pressed="false">وضع العرض على الشاشة الكبيرة</button><p class="ok" id="ok" role="status" aria-live="polite"></p></details>
+</main><script>
+(function(){var ok=document.getElementById('ok');
+function say(t){ok.textContent=t;setTimeout(function(){ok.textContent=''},2500)}
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+var u=location.origin+(b.dataset.copy||location.pathname);
+function fb(){var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();try{document.execCommand('copy');say('نُسخ الرابط')}catch(e){say(u)}t.remove()}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(function(){say('نُسخ الرابط')},fb)}else fb()})});
+var pm=document.getElementById('pm');pm.addEventListener('click',function(){var on=document.body.classList.toggle('present');pm.setAttribute('aria-pressed',on);pm.textContent=on?'إنهاء وضع العرض':'وضع العرض على الشاشة الكبيرة';if(on)window.scrollTo(0,0)})})();
+</script>
+</body></html>
