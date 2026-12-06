@@ -28,8 +28,7 @@
   "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 1,
   "used_in": [
-   "activity-4-1",
-   "exit-ticket-4-1"
+   "activity-4-1"
   ],
   "haykal_candidate": true,
   "outcome_code": "MAT.6.04.01.001"
@@ -165,8 +164,7 @@
   "outcome": "إيجاد التقريب الخطي لدالة عند نقطة",
   "station": 3,
   "used_in": [
-   "activity-4-1",
-   "exit-ticket-4-1"
+   "activity-4-1"
   ],
   "haykal_candidate": true,
   "outcome_code": "MAT.6.04.01.001"
@@ -183,8 +181,7 @@
   "outcome": "استخدام طريقة نيوتن لتقريب صفر دالة",
   "station": 3,
   "used_in": [
-   "activity-4-1",
-   "exit-ticket-4-1"
+   "activity-4-1"
   ],
   "haykal_candidate": true,
   "outcome_code": "MAT.6.04.01.002"
@@ -219,7 +216,8 @@
   "outcome_code": "MAT.6.04.01.001",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-A"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
@@ -237,7 +235,8 @@
   "outcome_code": "MAT.6.04.01.001",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-A"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
@@ -255,7 +254,8 @@
   "outcome_code": "MAT.6.04.01.001",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-A"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
@@ -273,7 +273,8 @@
   "outcome_code": "MAT.6.04.01.002",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-B"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
@@ -291,7 +292,8 @@
   "outcome_code": "MAT.6.04.01.002",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-B"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"
@@ -309,7 +311,8 @@
   "outcome_code": "MAT.6.04.01.002",
   "station": null,
   "used_in": [
-   "plan-4-1-docx"
+   "plan-4-1-docx",
+   "exit-ticket-4-1-B"
   ],
   "haykal_candidate": false,
   "plan_file": "الدرس_4-1_خطة_وتذاكر_خروج_وأسئلة_بنك.docx"

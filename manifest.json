@@ -7263,7 +7263,12 @@
   {
    "path": "g12-advanced/t2/exit-4-1-k7q2m9/index.html",
    "src": "site/g12-advanced/t2/exit-4-1-k7q2m9/index.html",
-   "sha256": "630e5df1709b655642768412b69b220f7f84df6b5bd96c16e2bd2bafc2024de5"
+   "sha256": "d52a3240554cb12363f16925cea18383df1210f693db7b1b940516930f0fed9b"
+  },
+  {
+   "path": "g12-advanced/t2/exit-4-1-b-p4x8d2/index.html",
+   "src": "site/g12-advanced/t2/exit-4-1-b-p4x8d2/index.html",
+   "sha256": "d50ecb0be05f319b933017ef7f753d42ff82a8a26f66884c5a4cd7279a20cf6f"
   }
  ]
 }
