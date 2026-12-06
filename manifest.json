@@ -7211,6 +7211,11 @@
    "sha256": "f086f2f5745194bbf4dc34afa2d1be61962d039db1800b8550bd904fb2f27daa"
   },
   {
+   "path": "g12-advanced/t2/lesson-4-1/index.html",
+   "src": "site/g12-advanced/t2/lesson-4-1/index.html",
+   "sha256": "f324866d9a719e7772f96bfe36eefc6412d53ec5972686c12b307078cacc3963"
+  },
+  {
    "path": "g12-general/haykal-enrichment/index.html",
    "src": "site/g12-general/haykal-enrichment/index.html",
    "sha256": "2726805bf643690833faf06b00bb85daaa9d32b4e4d22e3cdd7c69762b67e035"

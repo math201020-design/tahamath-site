@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نشاط الدرس 4-1: التقريب الخطي وطريقة نيوتن | أكاديمية طه للرياضيات</title>
+<style>
+:root{--m:#6E1E30;--md:#3A0E18;--g:#D4A843;--gl:#F0CD78;--bg:#FBF6EE;--ink:#2A0A12;--ok:#1F7A44;--no:#C62828}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+header{background:radial-gradient(circle at 50% 0,var(--m),var(--md));color:#fff;padding:18px 16px 14px;text-align:center;border-bottom:4px solid var(--g)}
+header h1{margin:0;font-size:1.25rem;color:var(--gl)}header p{margin:2px 0 0;font-size:.9rem;opacity:.9}
+.wrap{max-width:720px;margin:0 auto;padding:12px}
+.bar{background:#fff;border:1px solid #e6d9c0;border-radius:12px;padding:8px 12px;margin:10px 0;box-shadow:0 2px 6px #0001}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.9rem;flex-wrap:wrap}
+.track{height:12px;background:#eee;border-radius:8px;position:relative;margin-top:6px;overflow:visible}
+.fill{height:100%;background:linear-gradient(90deg,var(--g),var(--ok));border-radius:8px;width:0;transition:width .4s}
+.goal{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--m);left:20%;right:auto}.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 2px;line-height:1.25;text-align:center}.fr>i{font-style:normal;padding:0 3px}.fr>i:first-child{border-bottom:1.5px solid currentColor}
+.stations{display:flex;gap:6px;margin:8px 0}
+.st{flex:1;text-align:center;padding:6px 2px;border-radius:10px;background:#fff;border:2px solid #e6d9c0;font-size:.85rem}
+.st.on{border-color:var(--m);background:#fff3f5;font-weight:700}.st.done{border-color:var(--ok);background:#effaf3}
+.card{background:#fff;border:1px solid #e6d9c0;border-radius:14px;padding:14px;margin:10px 0;box-shadow:0 2px 8px #0001}
+.q{font-size:1.05rem;margin:0 0 10px}.rad{white-space:nowrap}.ov{border-top:1.6px solid currentColor;padding:0 2px 0 1px;margin-right:0;line-height:1.2;display:inline-block}.m{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:"Cambria Math","STIX Two Math",Georgia,serif}
+.opt{display:block;width:100%;text-align:right;background:#fff;border:2px solid #e0d2b8;border-radius:12px;padding:10px 12px;margin:7px 0;font:inherit;cursor:pointer;min-height:46px}
+.opt,.opt[disabled]{color:var(--ink);opacity:1}.opt:hover{border-color:var(--g)}.opt.good{border-color:var(--ok);background:#effaf3}.opt.bad{border-color:var(--no);background:#fdeeee}
+.btn{background:var(--m);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;cursor:pointer;margin:4px 0 0 6px}
+.btn.alt{background:#fff;color:var(--m);border:2px solid var(--m)}.btn[disabled]{opacity:.45;cursor:default}
+.hint,.sol{display:none;margin-top:10px;padding:10px;border-radius:10px}.hint{background:#fff7dd;border:1px dashed var(--g)}.sol{background:#f4f7fb;border:1px solid #c9d6ea}
+.sol ol{margin:6px 0 0;padding-right:20px}.stars{font-size:1.3rem;color:var(--g);letter-spacing:2px}
+.fb{margin-top:8px;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+footer{text-align:center;font-size:.8rem;color:#7a6a58;padding:16px}
+</style></head><body>
+<header><h1>أكاديمية طه للرياضيات</h1><p>الصف الثاني عشر المتقدم • الدرس 4-1: التقريب الخطي وطريقة نيوتن</p></header>
+<div class="wrap">
+<div class="bar"><div class="row"><span id="stat">المحطة 1 من 3</span><span>الإتقان: <b id="pct">0%</b> (الهدف 80%)</span><span class="stars" id="stars"></span></div>
+<div class="track"><div class="fill" id="fill"></div><div class="goal" title="هدف الإتقان 80%"></div></div></div>
+<div class="stations" id="stations"></div>
+<div id="main"></div>
+<footer>تصحيح فوري • الحل بالخطوات يظهر بعد الإجابة • الاسم في لوحة الأبطال اختياري</footer>
+</div>
+<script>
+var L=[
+{n:'المحطة 1: أساسي',q:[
+{t:'إذا كان <span class="m">f(x) = √x</span> فإن <span class="m">L(x) = 2 + (x − 4)/4</span> هو التقريب الخطي عند <span class="m">x₀ = 4</span>. قدّر <span class="m">√4.2</span>.',o:['2.05','2.2','2.025','1.95'],a:0,h:'عوّض <span class="m">x = 4.2</span> في <span class="m">L(x)</span>.',s:['<span class="m">x − 4 = 0.2</span>','<span class="m">L(4.2) = 2 + 0.2/4 = 2.05</span>']},
+{t:'قدّر <span class="m">2/0.99</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = 2/x</span> عند <span class="m">x₀ = 1</span>.',o:['2.02','1.98','2.01','2.2'],a:0,h:'<span class="m">f′(x) = −2/x²</span>، إذن <span class="m">f′(1) = −2</span>.',s:['<span class="m">f(1) = 2</span> و<span class="m">f′(1) = −2</span>','<span class="m">L(x) = 2 − 2(x − 1)</span>','<span class="m">L(0.99) = 2 − 2(−0.01) = 2.02</span>']},
+{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x² − 5</span> بالتخمين الأولي <span class="m">x₀ = 2</span>. أوجد <span class="m">x₁</span>.',o:['2.25','1.75','2.5','0.75'],a:0,h:'<span class="m">x₁ = x₀ − f(x₀)/f′(x₀)</span>',s:['<span class="m">f(2) = −1</span> و<span class="m">f′(2) = 4</span>','<span class="m">x₁ = 2 − (−1)/4 = 2.25</span>']},
+{t:'قدّر <span class="m">e<sup>0.1</sup></span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = e<sup>x</sup></span> عند <span class="m">x₀ = 0</span>.',o:['1.1','1.01','1.0','0.9'],a:0,h:'مشتقة <span class="m">e<sup>x</sup></span> هي <span class="m">e<sup>x</sup></span>، وقيمتها عند <span class="m">x = 0</span> تساوي <span class="m">1</span>.',s:['<span class="m">L(x) = 1 + x</span>','<span class="m">L(0.1) = 1.1</span>']}]},
+{n:'المحطة 2: متوسط',q:[
+{t:'قدّر <span class="m">∛8.1</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = ∛x</span> عند <span class="m">x₀ = 8</span> (قرّب إلى 4 منازل عشرية).',o:['2.0083','2.0333','2.0125','1.9917'],a:0,h:'<span class="m">f′(x) = 1/(3·∛x²)</span>، وقيمتها عند <span class="m">x = 8</span> تساوي <span class="m">1/12</span>.',s:['<span class="m">L(x) = 2 + (x − 8)/12</span>','<span class="m">L(8.1) = 2 + 0.1/12 ≈ 2.0083</span>']},
+{t:'قدّر <span class="m">sin 3.0</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = sin x</span> عند <span class="m">x₀ = π</span> (الزاوية بالراديان).',o:['0.1416','−0.1416','3.0','0'],a:0,h:'<span class="m">f(π) = 0</span> و<span class="m">f′(π) = cos π = −1</span>.',s:['<span class="m">L(x) = 0 − (x − π) = π − x</span>','<span class="m">L(3.0) = π − 3 ≈ 0.1416</span>','النتيجة موجبة، وهذا منطقي لأن <span class="m">3.0</span> أقل من <span class="m">π</span> فتكون <span class="m">sin 3.0</span> موجبة.']},
+{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x³ − 7</span> بالتخمين الأولي <span class="m">x₀ = 2</span>. أوجد <span class="m">x₁</span> (قرّب إلى 4 منازل عشرية).',o:['1.9167','2.0833','1.8571','1.75'],a:0,h:'<span class="m">f′(x) = 3x²</span>.',s:['<span class="m">f(2) = 1</span> و<span class="m">f′(2) = 12</span>','<span class="m">x₁ = 2 − 1/12 ≈ 1.9167</span>']},
+{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x³ + 4x² − x − 1</span> بالتخمين الأولي <span class="m">x₀ = −1</span>. أوجد <span class="m">x₁</span>.',o:['−1/2','−3/2','1','−4'],a:0,h:'<span class="m">f′(x) = 3x² + 8x − 1</span>.',s:['<span class="m">f(−1) = 3</span> و<span class="m">f′(−1) = −6</span>','<span class="m">x₁ = −1 − 3/(−6) = −1 + 1/2 = −1/2</span>']}]},
+{n:'المحطة 3: تحدٍّ',q:[
+{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = 4x³ − 7x² + 1</span> بالتخمين الأولي <span class="m">x₀ = 1</span>. ما نتيجة تطبيق الطريقة في هذه الحالة؟',o:['<span class="m">x₁ = 0</span> ثم تتعذر الخطوة التالية لأن <span class="m">f′(0) = 0</span>','<span class="m">x₁ = 0</span> ثم <span class="m">x₂ = 1</span> ويستمر التكرار بلا مشكلة','<span class="m">x₁ = 2</span> ثم تتعذر الخطوة التالية','<span class="m">x₁ = 1</span> لأن <span class="m">x₀</span> جذر للدالة <span class="m">f</span>'],a:0,h:'احسب <span class="m">f(1)</span> و<span class="m">f′(1)</span> أولاً.',s:['<span class="m">f(1) = −2</span> و<span class="m">f′(x) = 12x² − 14x</span> ومنه <span class="m">f′(1) = −2</span>','<span class="m">x₁ = 1 − (−2)/(−2) = 0</span>','<span class="m">f′(0) = 0</span> فالمماس أفقي ولا يقطع محور <span class="m">x</span>، فلا يمكن حساب <span class="m">x₂</span>.']},
+{t:'قدّر <span class="m">∜16.08</span> باستعمال التقريب الخطي للدالة <span class="m">f(x) = ∜x</span> عند <span class="m">x₀ = 16</span>.',o:['2.0025','2.005','2.02','1.9975'],a:0,h:'<span class="m">f′(x) = 1/(4·∜x³)</span>، وقيمتها عند <span class="m">x = 16</span> تساوي <span class="m">1/32</span>.',s:['<span class="m">L(x) = 2 + (x − 16)/32</span>','<span class="m">L(16.08) = 2 + 0.08/32 = 2.0025</span>']},
+{t:'طُبّقت طريقة نيوتن على <span class="m">f(x) = x² − 11</span> بالتخمين الأولي <span class="m">x₀ = 3</span>. أوجد <span class="m">x₁</span>.',o:['10/3','8/3','7/2','11/3'],a:0,h:'<span class="m">f(3) = −2</span> و<span class="m">f′(3) = 6</span>.',s:['<span class="m">x₁ = 3 − (−2)/6 = 3 + 1/3 = 10/3</span>']},
+{t:'قدّرنا <span class="m">√5</span> بالتقريب الخطي للدالة <span class="m">√x</span> عند <span class="m">x₀ = 4</span> فكان <span class="m">L(5) = 2.25</span>. هل هذا التقدير أكبر أم أصغر من القيمة الحقيقية؟',o:['أكبر، لأن المنحنى مقعّر للأسفل فيقع تحت مماسه','أصغر، لأن المنحنى مقعّر للأسفل فيقع فوق مماسه','أكبر، لأن المماس دائماً تحت المنحنى','يساوي القيمة الحقيقية'],a:0,h:'فكّر في تقعّر منحنى <span class="m">y = √x</span>: هل يقع المنحنى فوق مماسه أم تحته؟',s:['<span class="m">√5 ≈ 2.236 &lt; 2.25</span>','منحنى الجذر مقعّر للأسفل، فالمماس يقع فوقه، فيكون التقدير أكبر.']}]}];
+var st={s:0,i:0,right:0,total:0,res:[]};var main=document.getElementById('main');
+function shuf(a){var o=a.map(function(x,k){return{x:x,k:k}});for(var i=o.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=o[i];o[i]=o[j];o[j]=t}return o}
+function head(){document.getElementById('stat').textContent='المحطة '+(st.s+1)+' من 3 — السؤال '+(st.i+1)+' من '+L[st.s].q.length;
+var all=L.reduce(function(a,b){return a+b.q.length},0);var p=Math.round(100*st.right/all);document.getElementById('pct').textContent=p+'%';document.getElementById('fill').style.width=p+'%';
+document.getElementById('stars').textContent=new Array(Math.min(5,Math.floor(st.right/2))+1).join('★');
+document.getElementById('stations').innerHTML=L.map(function(l,k){return'<div class="st '+(k<st.s?'done':k==st.s?'on':'')+'">'+l.n+'</div>'}).join('')}
+var G='[\\w.π′₀₁₂²³√∛·]';
+var FR=new RegExp('(\\([^()]*\\)|'+G+'+(?:\\([^()]*\\))?)\\/(\\([^()]*\\)|'+G+'+(?:\\([^()]*\\))?)','g');
+function un(t){return /^\([^()]*\)$/.test(t)?t.slice(1,-1):t}
+function fr(t){return t.replace(FR,function(m,a,b){return'<span class="fr"><i>'+un(a)+'</i><i>'+un(b)+'</i></span>'})}
+function fm(h){return h.replace(/<span class="m">([\s\S]*?)<\/span>/g,function(m,x){return'<span class="m">'+fr(x)+'</span>'})}
+function fx(h){h=fm(h);return h.replace(/([√∛∜])(\d+(?:\.\d+)?|[a-z]³?²?)/g,'<span class="rad">$1<span class="ov">$2</span></span>')}
+function show(){head();var q=L[st.s].q[st.i];var o=shuf(q.o.map(function(t,k){return t}));var c=document.createElement('div');c.className='card';
+var h='<p class="q">'+q.t+'</p>';o.forEach(function(e,n){h+='<button class="opt" data-k="'+n+'"><bdi dir="'+(/[\u0600-\u06FF]/.test(e.x)?'rtl':'ltr')+'">'+(/[\u0600-\u06FF]/.test(e.x)?e.x:'<span class="m">'+e.x+'</span>')+'</bdi></button>'});
+h+='<div><button class="btn alt" id="hb">تلميح</button></div><div class="hint" id="hint">'+q.h+'</div><div class="fb" id="fb"></div><div class="sol" id="sol"><b>الحل بالخطوات:</b><ol>'+q.s.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ol></div><div id="nx"></div>';
+c.innerHTML=fx(h);main.innerHTML='';main.appendChild(c);
+c.querySelector('#hb').onclick=function(){c.querySelector('#hint').style.display='block'};
+c.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){var k=+b.dataset.k,good=o[k].k===q.a;st.total++;if(good)st.right++;
+c.querySelectorAll('.opt').forEach(function(x){x.disabled=true;if(o[+x.dataset.k].k===q.a)x.classList.add('good')});if(!good)b.classList.add('bad');
+var fb=c.querySelector('#fb');fb.className='fb '+(good?'ok':'no');fb.textContent=good?'إجابة صحيحة ✓':'إجابة غير صحيحة، راجع الحل أدناه';c.querySelector('#sol').style.display='block';
+var last=st.i==L[st.s].q.length-1&&st.s==L.length-1;var nb=document.createElement('button');nb.className='btn';nb.textContent=last?'عرض النتيجة':'التالي';nb.onclick=next;c.querySelector('#nx').appendChild(nb);head()}})}
+function next(){st.i++;if(st.i>=L[st.s].q.length){st.s++;st.i=0}if(st.s>=L.length)return end();show()}
+function end(){st.s=L.length-1;head();document.getElementById('stat').textContent='انتهى النشاط';var p=Math.round(100*st.right/st.total),ok=p>=80;document.getElementById('stations').innerHTML='';
+main.innerHTML='<div class="card"><h2>'+(ok?'أحسنت! حققتَ هدف الإتقان.':'لم تبلغ هدف الإتقان بعد')+'</h2><p>نتيجتك: '+st.right+' من '+st.total+' ('+p+'%). هدف الإتقان 80%.</p><p>'+(ok?'أنت جاهز للانتقال إلى الدرس التالي.':'راجع الحلول وأعد المحاولة.')+'</p><button class="btn" onclick="location.reload()">إعادة المحاولة</button></div>'+(ok?hero(p):'')}
+var BAD=['غبي','حمار','كلب','تافه','احمق','أحمق'];
+function okName(n){var t=n.replace(/[\u064B-\u065F\u0640]/g,'').toLowerCase();return !BAD.some(function(w){return t.indexOf(w)>-1})}
+function hero(p){return '<div class="card" id="hero"><h3>لوحة الأبطال</h3><p>اكتب اسماً تحب أن يظهر (اختياري)، أو اتركه فارغاً فتظهر «بطل مجهول».</p><input id="hn" maxlength="24" placeholder="الاسم الذي يظهر على اللوحة" style="width:100%;font:inherit;padding:10px;border:2px solid #e0d2b8;border-radius:10px"><div id="hm" class="fb no"></div><button class="btn" id="hb2">أضفني إلى اللوحة</button><div id="board"></div><p style="font-size:.8rem;color:#7a6a58">لا يُسجَّل إلا الاسم الذي تكتبه ونسبتك؛ ولا تكتب اسمك الحقيقي إن لم تحب.</p></div>'}
+var API='https://script.google.com/macros/s/AKfycbxahl-L91Dj-QsfI9fVI1FZZk8dqAzh10BOVrs9EG0qBFfLAkhj_6xdFYLEzaXTWAYEAw/exec',LESSON='4-1';
+function vid(){var v='';try{v=localStorage.getItem('vid41')||''}catch(x){}if(!v){v='v'+Math.random().toString(36).slice(2,12)+Date.now().toString(36);try{localStorage.setItem('vid41',v)}catch(x){}}return v}
+function showTop(){var s=document.createElement('script');window.__top=function(r){var d=(r&&r.top)||[];document.getElementById('board').innerHTML=d.length?'<ol>'+d.map(function(x){return'<li>'+String(x.n).replace(/[<>&]/g,'')+' — '+x.p+'%</li>'}).join('')+'</ol>':'<p>كن أول بطل في هذا الدرس.</p>'};s.src=API+'?action=top&lesson='+LESSON+'&callback=__top&t='+Date.now();document.body.appendChild(s)}
+document.addEventListener('click',function(e){if(e.target.id!=='hb2')return;var n=document.getElementById('hn').value.trim();var hm=document.getElementById('hm');
+if(n&&!okName(n)){hm.textContent='هذا الاسم غير مناسب، اختر اسماً آخر أو اتركه فارغاً.';return}hm.textContent='';
+e.target.disabled=true;var im=new Image();im.onload=im.onerror=function(){setTimeout(showTop,1200)};
+im.src=API+'?action=add&lesson='+LESSON+'&vid='+vid()+'&score='+st.right+'&total='+st.total+'&name='+encodeURIComponent(n)+'&t='+Date.now()});
+show();
+</script></body></html>
