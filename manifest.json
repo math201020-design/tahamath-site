@@ -7269,6 +7269,16 @@
    "path": "g12-advanced/t2/exit-4-1-b-p4x8d2/index.html",
    "src": "site/g12-advanced/t2/exit-4-1-b-p4x8d2/index.html",
    "sha256": "9b3a1c03d2333f032cfff2185a7557f48bf28143fc80938b65d04a5c736c5289"
+  },
+  {
+   "path": "g12-advanced/t2/graph-riemann/index.html",
+   "src": "site/g12-advanced/t2/graph-riemann/index.html",
+   "sha256": "311277fc6c6d19df638666292251a4c1f92c4572ade17b320aafb8bf866d0618"
+  },
+  {
+   "path": "g11-advanced/t2/graph-ellipse/index.html",
+   "src": "site/g11-advanced/t2/graph-ellipse/index.html",
+   "sha256": "792140d8c23bdc62d6b06b562586ec3cc35cf67c4ec42ce6ab32d1e42a783802"
   }
  ]
 }

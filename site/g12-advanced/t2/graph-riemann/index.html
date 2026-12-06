@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسم تفاعلي: مجموع ريمان والتكامل المحدود | رياضيات 12 متقدم</title>
+<meta name="description" content="حرّك عدد المستطيلات واختر نقطة التقييم وشاهد مجموع ريمان يقترب من قيمة التكامل المحدود. رسم تفاعلي للصف الثاني عشر المتقدم، الفصل الثاني.">
+<style>
+:root{color-scheme:light;--ink:#14213d;--mute:#5b6577;--line:#d7deea;--bg:#f5f7fb;--card:#fff;--blue:#1f5fbf;--blue2:#d6e4fb;--red:#c0392b;--gold:#b8860b;--ok:#17803d;--okbg:#e6f5ec;--warn:#9a5b00;--warnbg:#fff3de}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.9 "Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:auto;padding:16px 12px 48px}
+header{text-align:center;padding:6px 0 4px}
+.acad{font-weight:700;color:var(--mute);font-size:14px}
+h1{font-size:clamp(24px,5.5vw,32px);line-height:1.4;margin:4px 0 2px}
+.ref{color:var(--mute);font-size:14.5px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px;margin-top:14px;box-shadow:0 2px 8px rgba(20,33,61,.06)}
+.card h2{font-size:18px;margin:0 0 8px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.f{font-family:"Times New Roman",Georgia,serif;font-style:italic}
+.goal{background:#eef4ff;border:1.5px solid var(--blue2);border-radius:14px;padding:8px 12px;font-weight:600}
+.ctl{display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lab{font-weight:700;margin-inline-end:4px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:4px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;font:700 16px/1.4 "Segoe UI",Tahoma,sans-serif;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--blue);background:var(--blue2);color:#0e2f66}
+button:focus-visible,input:focus-visible{outline:3px solid #e7a917;outline-offset:2px}
+input[type=range]{width:100%;height:44px;accent-color:var(--blue)}
+.nv{font-weight:800;font-size:20px;min-width:3ch;text-align:center;direction:ltr;display:inline-block}
+.stp{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;font:800 22px/1 "Segoe UI",Tahoma,sans-serif;cursor:pointer}
+.plot{border:1.5px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.plot svg{display:block;width:100%;height:auto}
+.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.read div{background:#f7f9fd;border:1.5px solid var(--line);border-radius:12px;padding:6px 8px;text-align:center;line-height:1.5}
+.read small{display:block;color:var(--mute);font-weight:600;font-size:13px}
+.read b{font-size:19px;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.read .err b{color:var(--red)}
+.hint{font-size:15px;color:var(--mute);margin:8px 0 0}
+.note{margin-top:10px;border-radius:12px;padding:8px 12px;font-weight:600;font-size:16px;line-height:1.8}
+.note.ok{background:var(--okbg);color:#0f5c2b}
+.note.wa{background:var(--warnbg);color:var(--warn)}
+.tw{overflow-x:auto;margin-top:6px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:15.5px;margin-top:6px}
+th,td{border:1.5px solid var(--line);padding:4px 2px;font-size:14px;text-align:center}
+th{background:#eef2f9}
+td.num{direction:ltr;unicode-bidi:isolate}
+.q{margin-top:10px}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{min-height:48px;text-align:start;border:2px solid var(--line);background:#fff;border-radius:12px;padding:6px 12px;font:600 16.5px/1.6 "Segoe UI",Tahoma,sans-serif;color:var(--ink);cursor:pointer}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--red);background:#fdecea}
+.opt:disabled{cursor:default}
+.why{margin-top:8px;border:2px solid #8fd3a8;background:#f0fbf4;border-radius:12px;padding:8px 12px}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:14.5px;color:var(--mute);margin-top:8px}
+.leg i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-inline-end:4px}
+footer{text-align:center;color:var(--mute);font-size:13.5px;margin-top:20px}
+@media(max-width:480px){.read{grid-template-columns:1fr 1fr}.read div:last-child{grid-column:1/-1}body{font-size:16.5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="acad">أكاديمية طه للرياضيات · رسم تفاعلي</div>
+  <h1>مجموع ريمان والتكامل المحدود</h1>
+  <div class="ref">رياضيات 12 متقدم · الفصل الثاني · الوحدة 5 · الدرس <bdi dir="ltr">5-4</bdi> التكامل المحدود</div>
+</header>
+
+<section class="card">
+  <p class="goal" style="margin:0">المطلوب: حرّك عدد المستطيلات <span class="ltr f">n</span> وغيّر نقطة التقييم، ولاحظ كيف يقترب مجموع ريمان من قيمة التكامل المحدود <span class="ltr">∫ <span class="f">f</span>(<span class="f">x</span>) d<span class="f">x</span></span>.</p>
+</section>
+
+<section class="card ctl" aria-label="لوحة التحكم">
+  <div>
+    <span class="lab">الدالة:</span>
+    <div class="seg" id="fns" role="group" aria-label="اختيار الدالة"></div>
+  </div>
+  <div>
+    <span class="lab">نقطة التقييم:</span>
+    <div class="seg" id="mds" role="group" aria-label="اختيار نقطة التقييم"></div>
+  </div>
+  <div>
+    <div class="row" style="justify-content:space-between">
+      <label class="lab" for="rn">عدد المستطيلات <span class="ltr f">n</span>:</label>
+      <span class="row"><button class="stp" id="dn" type="button" aria-label="أنقص مستطيلاً">−</button><span class="nv" id="nv" aria-live="polite">4</span><button class="stp" id="up" type="button" aria-label="زد مستطيلاً">+</button></span>
+    </div>
+    <input id="rn" type="range" min="1" max="200" value="4" step="1">
+  </div>
+</section>
+
+<section class="card">
+  <div class="plot"><svg id="svg" direction="ltr" viewBox="0 0 640 380" role="img" aria-label="منحنى الدالة مع مستطيلات ريمان"></svg></div>
+  <div class="leg" id="leg"></div>
+  <div class="read" aria-live="polite">
+    <div><small>مجموع ريمان <span class="ltr f">S<sub style="font-size:.7em">n</sub></span></small><b id="rs">0</b></div>
+    <div><small>قيمة التكامل المحدود</small><b id="ri">0</b></div>
+    <div class="err"><small>الخطأ المطلق</small><b id="re">0</b></div>
+  </div>
+  <p class="hint" id="info"></p>
+</section>
+
+<section class="card">
+  <h2>جرّب بنفسك: تحدٍّ</h2>
+  <div class="goal" id="chal">حرّك <span class="ltr f">n</span> حتى يصبح الخطأ المطلق أقل من <b class="ltr">0.05</b> بنقطة التقييم الحالية.</div>
+  <div id="cst" class="note wa" role="status">الخطأ الحالي أكبر من الهدف. زد عدد المستطيلات.</div>
+  <p class="hint">غيّر الدالة أو نقطة التقييم، وقارن أصغر قيمة لـ <span class="ltr f">n</span> تحقق الهدف في كل حالة.</p>
+</section>
+
+<section class="card">
+  <h2>جدول التقارب للدالة المختارة</h2>
+  <div class="tw"><table id="tb"><thead><tr><th><span class="ltr f">n</span></th><th>الأيسر</th><th>الأيمن</th><th>الأوسط</th><th>الأدنى</th><th>الأعلى</th></tr></thead><tbody></tbody></table></div>
+  <p class="hint">الأعمدة تعرض كل نقاط التقييم مع الأدنى والأعلى. لاحظ أن قيمة التكامل تقع دائماً بين المجموع الأدنى والمجموع الأعلى.</p>
+</section>
+
+<section class="card">
+  <h2>اختر الإجابة الصحيحة</h2>
+  <div id="qs"></div>
+</section>
+
+<footer>أكاديمية طه للرياضيات · الفصل الثاني</footer>
+</main>
+
+<script>
+(()=>{
+"use strict";
+const FN=[
+ {k:'x2',nm:'x²',f:x=>x*x,a:0,b:2,I:8/3,ymax:4.4,inc:true,txt:'f(x) = x²  على  [0, 2]'},
+ {k:'sin',nm:'sin x',f:Math.sin,a:0,b:Math.PI,I:2,ymax:1.2,inc:null,txt:'f(x) = sin x  على  [0, π]'},
+ {k:'sqrt',nm:'√x',f:Math.sqrt,a:0,b:4,I:16/3,ymax:2.4,inc:true,txt:'f(x) = √x  على  [0, 4]'},
+ {k:'dec',nm:'4 − x²',f:x=>4-x*x,a:0,b:2,I:16/3,ymax:4.4,inc:false,txt:'f(x) = 4 − x²  على  [0, 2]'},
+ {k:'exp',nm:'eˣ',f:Math.exp,a:0,b:1,I:Math.E-1,ymax:3,inc:true,txt:'f(x) = eˣ  على  [0, 1]'}
+];
+const MD=[['L','المجموع الأيسر'],['R','المجموع الأيمن'],['M','المجموع الأوسط'],['LO','المجموع الأدنى'],['UP','المجموع الأعلى']];
+const S={fi:0,m:'L',n:4};
+const $=id=>document.getElementById(id);
+const fmt=v=>(Math.abs(v)<1e-12?0:v).toFixed(4);
+const minmax=(F,x0,x1)=>{let lo=Infinity,hi=-Infinity;for(let j=0;j<=60;j++){const y=F.f(x0+(x1-x0)*j/60);if(y<lo)lo=y;if(y>hi)hi=y}return[lo,hi]};
+const sample=(F,m,x0,x1)=>{
+  if(m==='L')return F.f(x0);
+  if(m==='R')return F.f(x1);
+  if(m==='M')return F.f((x0+x1)/2);
+  const [lo,hi]=minmax(F,x0,x1);return m==='LO'?lo:hi};
+const sum=(F,m,n)=>{const dx=(F.b-F.a)/n;let s=0;for(let i=0;i<n;i++)s+=sample(F,m,F.a+i*dx,F.a+(i+1)*dx)*dx;return s};
+const W=640,H=380,PL=46,PR=16,PT=16,PB=40;
+const SVGNS='http://www.w3.org/2000/svg';
+function draw(){
+  const F=FN[S.fi],n=S.n,dx=(F.b-F.a)/n;
+  const X=x=>PL+(x-F.a)/(F.b-F.a)*(W-PL-PR);
+  const Y=y=>H-PB-y/F.ymax*(H-PT-PB);
+  let o='';
+  const g=document.createElementNS(SVGNS,'g');
+  // grid + axes
+  const xs=F.k==='sin'?[0,Math.PI/2,Math.PI]:F.k==='exp'?[0,.25,.5,.75,1]:[0,1,2,3,4].filter(v=>v<=F.b);
+  const xl=F.k==='sin'?['0','π/2','π']:xs.map(String);
+  xs.forEach((v,i)=>{o+=`<line x1="${X(v)}" y1="${PT}" x2="${X(v)}" y2="${H-PB}" stroke="#e6ebf3"/><text x="${X(v)}" y="${H-PB+20}" text-anchor="middle" font-size="14" fill="#5b6577" direction="ltr">${xl[i]}</text>`});
+  const ys=[];for(let v=0;v<=F.ymax;v+=F.ymax>3?1:F.ymax>1.5?.5:.5)ys.push(v);
+  ys.forEach(v=>{o+=`<line x1="${PL}" y1="${Y(v)}" x2="${W-PR}" y2="${Y(v)}" stroke="#eef1f7"/><text x="${PL-8}" y="${Y(v)+5}" text-anchor="end" font-size="14" fill="#5b6577" direction="ltr">${v%1?v.toFixed(1):v}</text>`});
+  o+=`<line x1="${PL}" y1="${H-PB}" x2="${W-PR}" y2="${H-PB}" stroke="#14213d" stroke-width="1.6"/><line x1="${PL}" y1="${PT}" x2="${PL}" y2="${H-PB}" stroke="#14213d" stroke-width="1.6"/>`;
+  // rectangles
+  const thin=n>60;
+  for(let i=0;i<n;i++){
+    const x0=F.a+i*dx,x1=x0+dx,h=sample(F,S.m,x0,x1);
+    const top=Math.max(h,0),y=Y(top),hh=Math.max(Y(0)-Y(top),0);
+    o+=`<rect x="${X(x0)}" y="${y}" width="${Math.max(X(x1)-X(x0),.5)}" height="${hh}" fill="#1f5fbf" fill-opacity=".28" stroke="${thin?'none':'#1f5fbf'}" stroke-width="1.2"/>`;
+    if(!thin&&n<=20){const px=S.m==='L'?x0:S.m==='R'?x1:(x0+x1)/2;if(S.m==='L'||S.m==='R'||S.m==='M')o+=`<circle cx="${X(px)}" cy="${Y(F.f(px))}" r="3.6" fill="#c0392b"/>`}
+  }
+  // curve
+  let d='';const N=240;for(let j=0;j<=N;j++){const x=F.a+(F.b-F.a)*j/N;d+=(j?'L':'M')+X(x).toFixed(1)+' '+Y(F.f(x)).toFixed(1)}
+  o+=`<path d="${d}" fill="none" stroke="#c0392b" stroke-width="3"/>`;
+  $('svg').innerHTML=o;
+  const s=sum(F,S.m,n),e=Math.abs(s-F.I);
+  $('rs').textContent=fmt(s);$('ri').textContent=fmt(F.I);$('re').textContent=fmt(e);
+  $('nv').textContent=n;
+  const dxs=((F.b-F.a)/n);
+  $('info').innerHTML=`${(()=>{const p=F.txt.split(/\s+على\s+/);return `<bdi dir="ltr">${p[0]}</bdi> على <bdi dir="ltr">${p[1]}</bdi>`})()}<br>عرض كل مستطيل: <span class="ltr">Δx = (b − a)/n ≈ ${dxs.toFixed(4)}</span>`;
+  $('leg').innerHTML=`<span><i style="background:#c0392b"></i>منحنى الدالة</span><span><i style="background:#1f5fbf;opacity:.5"></i>مستطيلات ريمان</span>${(S.m==='L'||S.m==='R'||S.m==='M')&&n<=20?'<span><i style="background:#c0392b;border-radius:50%"></i>نقطة التقييم</span>':''}`;
+  const c=$('cst');
+  if(e<0.05){c.className='note ok';c.innerHTML=`أحسنت! عند <bdi dir="ltr"><i class="f">n</i> = ${n}</bdi> أصبح الخطأ <b class="ltr">${fmt(e)}</b>، وهو أقل من 0.05.`}
+  else{c.className='note wa';c.innerHTML=`الخطأ الحالي <b class="ltr">${fmt(e)}</b> أكبر من 0.05. زد عدد المستطيلات.`}
+  table();
+}
+function table(){
+  const F=FN[S.fi];
+  $('tb').querySelector('tbody').innerHTML=[2,4,10,50,200].map(n=>`<tr><td class="num"><b>${n}</b></td>${['L','R','M','LO','UP'].map(m=>`<td class="num">${fmt(sum(F,m,n))}</td>`).join('')}</tr>`).join('')+`<tr><td>التكامل</td><td colspan="5" class="num"><b>${fmt(F.I)}</b></td></tr>`;
+}
+function btns(){
+  $('fns').innerHTML=FN.map((F,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===S.fi}"><span class="ltr f">${F.nm}</span></button>`).join('');
+  $('mds').innerHTML=MD.map(([k,t])=>`<button type="button" data-m="${k}" aria-pressed="${k===S.m}">${t}</button>`).join('');
+}
+$('fns').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.fi=+b.dataset.i;btns();draw()};
+$('mds').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.m=b.dataset.m;btns();draw()};
+$('rn').oninput=e=>{S.n=+e.target.value;draw()};
+$('dn').onclick=()=>{S.n=Math.max(1,S.n-1);$('rn').value=S.n;draw()};
+$('up').onclick=()=>{S.n=Math.min(200,S.n+1);$('rn').value=S.n;draw()};
+
+/* quiz */
+const QS=[
+ {q:'الدالة <bdi dir="ltr">f(x) = x²</bdi> تزايدية على الفترة <bdi dir="ltr">[0, 2]</bdi>. المجموع الأيسر للدالة بأي عدد من المستطيلات يكون:',o:['أقل من قيمة التكامل','أكبر من قيمة التكامل','يساوي قيمة التكامل'],a:0,w:'في الدالة التزايدية يكون ارتفاع المستطيل عند الطرف الأيسر هو أصغر قيمة في الفترة الجزئية، فيقع المستطيل تحت المنحنى ويكون المجموع أقل من التكامل. جرّب ذلك: اختر x² ويسار وزد n.'},
+ {q:'عند زيادة عدد المستطيلات <bdi dir="ltr">n</bdi> إلى ما لا نهاية، فإن مجموع ريمان لدالة متصلة:',o:['يقترب من قيمة التكامل المحدود','يزداد بلا حدّ','يصبح صفراً'],a:0,w:'تعريف التكامل المحدود هو نهاية مجموع ريمان عندما n تؤول إلى ما لا نهاية، لأن عرض كل مستطيل Δx يؤول إلى الصفر.'},
+ {q:'للدالة <bdi dir="ltr">f(x) = 4 − x²</bdi> (تناقصية على الفترة <bdi dir="ltr">[0, 2]</bdi>) أيّ المجموعين أكبر من قيمة التكامل؟',o:['المجموع الأيسر','المجموع الأيمن','كلاهما أصغر من التكامل'],a:0,w:'في الدالة التناقصية يكون الطرف الأيسر هو أعلى نقطة في كل فترة جزئية، فيكون المستطيل فوق المنحنى والمجموع أكبر من التكامل. تأكد بنفسك من الرسم والجدول.'}
+];
+$('qs').innerHTML=QS.map((Q,qi)=>`<div class="q" data-q="${qi}"><b>${qi+1}.</b> ${Q.q}<div class="opts">${Q.o.map((t,oi)=>`<button type="button" class="opt" data-o="${oi}">${t}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('');
+$('qs').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;const box=b.closest('.q'),Q=QS[+box.dataset.q],oi=+b.dataset.o;
+  box.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(i===Q.a)x.classList.add('right')});
+  if(oi!==Q.a)b.classList.add('wrong');
+  const w=box.querySelector('.why');w.hidden=false;w.innerHTML=`<b>${oi===Q.a?'إجابة صحيحة. ':'الإجابة الصحيحة: '+Q.o[Q.a]+'. '}</b>${Q.w}`};
+btns();draw();
+})();
+</script>
+</body>
+</html>
