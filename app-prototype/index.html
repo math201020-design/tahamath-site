@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطتي: الثاني عشر عام</title>
+<meta name="claude:search" content="تطبيق تعلّم للجوال بالعربية لمادة الرياضيات: خطة دروس على شكل مسار متعرّج من الوحدات والبنود، مع نسبة تقدّم وأيام متتالية ونقاط وشهادة تُفتح بعد كل وحدة. يفتح الطالب كل بند ليشاهد الحل ويتدرّب ثم يعلّمه منجزاً. يشبه تطبيقات التعلّم المصغّر ذات المسارات والشارات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F8FB,#0B1530);--card:light-dark(#fff,#13224A);--ink:light-dark(#0E1C3A,#EEF1F7);--mute:light-dark(#5B6478,#A9B2C3);
+--line:light-dark(#D9DEE8,#24365F);--gold:#D4A843;--gold-d:light-dark(#8A6A1F,#E9C766);--gold-s:light-dark(#F6EBCB,#3A3115);
+--navy:#0E1C3A;--ok:#1FA35B;--ok-d:#16804A;--lock:light-dark(#C9CFDB,#2B3C66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.app{max-width:560px;margin:0 auto;min-height:100vh;padding-bottom:96px}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:14px 18px 16px}
+.hrow{display:flex;align-items:center;gap:10px}
+.hrow h1{font:700 26px/1.1 "IBM Plex Sans Arabic";margin:0;flex:1}
+.pill{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;font-weight:700;font-size:15px}
+.pill svg{width:18px;height:18px}
+.track{margin-top:12px;display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D2E6}
+.bar{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:9px;transition:width .5s}
+.next{margin:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;gap:14px;align-items:center}
+.medal{width:62px;height:62px;flex:none}
+.next small{color:var(--mute);font-size:13px}
+.next b{display:block;font-size:18px;line-height:1.35}
+.mini{height:6px;border-radius:6px;background:var(--line);margin-top:8px;overflow:hidden}
+.mini i{display:block;height:100%;background:var(--gold)}
+.unit{margin:26px 16px 6px;padding:14px 16px;border-radius:18px;background:var(--gold-s);display:flex;gap:12px;align-items:center}
+.unit .n{font:700 30px/1 Amiri,serif;color:var(--gold-d);width:44px;text-align:center}
+.unit h2{margin:0;font-size:17px;line-height:1.35}
+.unit p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.path{position:relative;padding:8px 0;overflow-x:clip}
+html{overflow-x:clip}
+.node>*{translate:var(--x,0) 0}
+.node{display:flex;flex-direction:column;align-items:center;width:100%;padding:10px 0;background:none;border:0}
+.node .c{width:76px;height:70px;border-radius:50%;display:grid;place-items:center;position:relative;transition:transform .15s}
+.node:active .c{transform:translateY(5px);box-shadow:none}
+.node .c svg{width:32px;height:32px}
+.node span{margin-top:12px;font-size:14px;font-weight:600;max-width:230px;text-align:center;line-height:1.4}
+.node.done .c{background:var(--ok);color:#fff}.node.done .c{box-shadow:0 7px 0 var(--ok-d)}
+.node.open .c{background:var(--gold);color:var(--navy)}.node.open .c{box-shadow:0 7px 0 #A8822B}
+.node.locked .c{background:var(--lock);color:var(--mute)}.node.locked .c{box-shadow:0 7px 0 light-dark(#AEB6C6,#1F2E55)}
+.node.locked span{color:var(--mute)}
+.node.check .c{border-radius:22px;width:84px}
+.node.cert .c{border-radius:22px;width:84px}
+.tip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 12px;font-size:14px;font-weight:700;margin-bottom:8px;box-shadow:0 4px 14px rgba(14,28,58,.12);animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.tip{animation:none}*{transition:none!important}}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+nav div{display:flex;max-width:560px;width:100%}
+nav button{flex:1;background:none;border:0;padding:10px 0 12px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;color:var(--mute);min-height:60px}
+nav button svg{width:24px;height:24px}
+nav button[aria-current=page]{color:var(--ink);font-weight:700}
+.view[hidden]{display:none}
+.sec{margin:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.sec h2{margin:0 0 6px;font-size:20px}
+.sec p{margin:0;color:var(--mute);font-size:15px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:14px;text-align:center;font-size:12px;color:var(--mute)}
+.week b{display:grid;place-items:center;height:40px;border-radius:12px;background:var(--bg);border:1px solid var(--line);color:var(--mute);font-size:15px;margin-top:4px}
+.week b.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.big{font:700 44px/1 "IBM Plex Sans Arabic";color:var(--gold-d)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 10px;text-align:center}
+.stats b{display:block;font-size:26px}.stats small{color:var(--mute);font-size:13px}
+.goal{display:flex;gap:12px;align-items:center;margin-top:14px;padding:12px;border-radius:14px;background:var(--bg)}
+.goal .ring{width:54px;height:54px;flex:none}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:14px;border:0;font-weight:700;font-size:16px;text-decoration:none;margin-top:10px}
+.btn.p{background:var(--gold);color:var(--navy);box-shadow:0 4px 0 #A8822B}
+.btn.s{background:var(--navy);color:#fff}
+.btn.g{background:var(--ok);color:#fff;box-shadow:0 4px 0 var(--ok-d)}
+.btn.o{background:none;border:1.5px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn:focus-visible,nav button:focus-visible,.node:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.scrim{position:fixed;inset:0;background:rgba(6,12,28,.55);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.scrim[hidden]{display:none}
+.sheet{background:var(--card);width:100%;max-width:560px;border-radius:24px 24px 0 0;padding:10px 20px calc(22px + env(safe-area-inset-bottom));max-height:90vh;overflow:auto}
+.grab{width:44px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 14px}
+.sheet h3{margin:4px 0 4px;font-size:21px;line-height:1.35}
+.sheet .k{font-size:13px;color:var(--gold-d);font-weight:700}
+.sheet p{color:var(--mute);margin:6px 0 4px;font-size:15px}
+.steps{list-style:none;margin:14px 0 4px;padding:0;display:grid;gap:8px}
+.steps li{display:flex;gap:10px;align-items:center;font-size:15px}
+.steps li i{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700;background:var(--gold-s);color:var(--gold-d)}
+.certs{display:grid;gap:12px;margin:16px}
+.cc{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:start;width:100%}
+.cc svg{width:48px;height:48px;flex:none}
+.cc b{display:block;font-size:16px}.cc small{color:var(--mute)}
+.cert{background:#FFFDF6;color:#0E1C3A;border:3px double #D4A843;border-radius:16px;padding:26px 18px;text-align:center;margin-top:8px}
+.cert .t{font:700 34px/1.2 Amiri,serif;color:#8A6A1F;margin:6px 0}
+.cert .nm{font:700 30px/1.3 Amiri,serif;border-bottom:1.5px solid #D4A843;display:inline-block;padding:0 18px 4px;margin:10px 0}
+.cert p{color:#3A4458;margin:6px 0;font-size:15px}
+.cert .ft{display:flex;justify-content:space-between;margin-top:18px;font-size:13px;color:#5B6478}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;font:inherit;font-size:16px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px}
+input:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.toast{position:fixed;top:16px;inset-inline:0;margin:auto;width:max-content;max-width:90%;background:var(--ok);color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;z-index:40;transition:opacity .3s,transform .3s}
+.toast[hidden]{display:block;opacity:0;transform:translateY(-20px);pointer-events:none}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:20px 16px}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="hrow">
+  <h1 id="ttl">خطتي</h1>
+  <div class="pill" title="أيام متتالية"><svg viewBox="0 0 24 24" fill="#F5B83A"><path d="M12 2s5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5S9 11 11 11c0-4 1-9 1-9z"/></svg><span id="strk">0</span></div>
+  <div class="pill" title="النقاط"><svg viewBox="0 0 24 24" fill="#D4A843"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><span id="xp">0</span></div>
+ </div>
+ <div class="track"><span>رياضيات الثاني عشر عام</span><div class="bar"><i id="pbar" style="width:0"></i></div><b id="ppct">0%</b></div>
+</header>
+
+<main>
+<section class="view" id="v-plan">
+ <div class="next" id="nextCard"></div>
+ <div id="path"></div>
+ <p class="note">نموذج أولي للتجربة: تقدّمك يُحفظ على هذا الجهاز فقط.</p>
+</section>
+
+<section class="view" id="v-chal" hidden>
+ <div class="sec">
+  <h2>تحدّي اليوم</h2>
+  <p>أنجز درساً واحداً كل يوم لتحافظ على شعلتك.</p>
+  <div class="goal"><svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--line)" stroke-width="4"/><circle id="ring" cx="18" cy="18" r="15" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round" stroke-dasharray="94.2" stroke-dashoffset="94.2" transform="rotate(-90 18 18)"/></svg><div><b id="goalT">0 من 1 درس</b><br><small style="color:var(--mute)" id="goalS">ابدأ درس اليوم</small></div></div>
+  <button class="btn p" id="goNext">ابدأ الدرس التالي</button>
+ </div>
+ <div class="sec">
+  <h2>هذا الأسبوع</h2>
+  <div class="week" id="week"></div>
+ </div>
+ <div class="stats">
+  <div><b id="sDone">0</b><small>درس منجز</small></div>
+  <div><b id="sBest">0</b><small>أطول شعلة</small></div>
+  <div><b id="sCert">0</b><small>شهادة</small></div>
+ </div>
+</section>
+
+<section class="view" id="v-cert" hidden>
+ <div class="sec"><h2>شهاداتي</h2><p>تُفتح شهادة عند إكمال كل وحدة: دروسها الخمسة ونموذج تدريبها.</p></div>
+ <div class="certs" id="certs"></div>
+</section>
+
+<section class="view" id="v-me" hidden>
+ <div class="sec">
+  <h2>الملف الشخصي</h2>
+  <label for="nm">اسمك كما يظهر على الشهادة</label>
+  <input id="nm" autocomplete="name" placeholder="اكتب اسمك">
+  <label for="gr">الصف والمسار</label>
+  <select id="gr"><option>الثاني عشر عام</option><option disabled>الثاني عشر متقدم (قريباً)</option><option disabled>الحادي عشر عام (قريباً)</option><option disabled>الحادي عشر متقدم (قريباً)</option><option disabled>العاشر (قريباً)</option></select>
+  <a class="btn s" href="https://tahamath.com/g12-general/mistakes/">أخطائي: راجع الأسئلة التي أخطأت فيها</a>
+  <a class="btn o" href="https://chat.whatsapp.com/LHEqxo2KXAFDa0xBJdtzc6">اسأل المعلم في مجموعة الصف</a>
+  <button class="btn o" id="reset">مسح تقدّمي والبدء من جديد</button>
+ </div>
+</section>
+</main>
+</div>
+
+<nav><div>
+ <button data-v="plan" aria-current="page"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 3 10v10a1 1 0 0 0 1 1h5v-6h6v6h5a1 1 0 0 0 1-1V10z"/></svg>خطتي</button>
+ <button data-v="chal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3s5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5S9 11 11 11c0-4 1-8 1-8z"/></svg>التحديات</button>
+ <button data-v="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>شهاداتي</button>
+ <button data-v="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>الملف</button>
+</div></nav>
+
+<div class="scrim" id="scrim" hidden><div class="sheet" role="dialog" aria-modal="true" id="sheet"></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+{
+const B='https://tahamath.com/g12-general/';
+const T=['','تحليل خواص التمثيلات البيانية للدوال التربيعية','تمثيل الدوال التربيعية بيانياً','حل المعادلات التربيعية باستخدام التمثيل البياني','حل المعادلات التربيعية باستخدام التحليل إلى العوامل','إكمال المربع في حالة ثلاثي حدود ليس مربعاً كاملاً','حل المعادلات التربيعية باستخدام القانون العام','استخدام المميز لتحديد عدد ونوع الجذور','تمثيل المتباينات التربيعية ذات المتغيرين بيانياً','إيجاد قيمة الدوال كثيرة الحدود','الأشكال العامة لتمثيلات الدوال كثيرة الحدود','تمثيل كثيرات الحدود بيانياً وتحديد أصفارها','القيم العظمى والصغرى للدوال كثيرة الحدود','قسمة كثيرات الحدود بالقسمة المطولة','قسمة كثيرات الحدود بالقسمة التركيبية','حل معادلات كثيرات الحدود بالتحليل إلى العوامل','تمثيل دوال النمو الأسي بيانياً','تمثيل دوال النمو والتضاؤل بيانياً','تصنيف وتحديد أنواع الدراسات','إعداد دراسات إحصائية','المساحة تحت منحنى التوزيع الطبيعي','حل المعادلات التربيعية بإكمال المربع','حل المتباينات التربيعية بمتغير واحد','جمع وطرح وضرب كثيرات الحدود','حل المعادلات الأسية','احتمالات التوزيع الطبيعي وقيم البيانات'];
+const M=[4,5,6,7,9,21,22,24];
+const U=[['الدوال والمعادلات التربيعية',1],['القانون العام والمميز وكثيرات الحدود',6],['كثيرات الحدود: التمثيل والقسمة',11],['الدوال الأسية والإحصاء',16],['مهارات متقدمة ومراجعة',21]];
+// build ordered steps
+const S=[];
+U.forEach(([name,a],u)=>{for(let n=a;n<a+5;n++)S.push({id:'b'+n,u,type:'band',n,t:T[n]});S.push({id:'p'+u,u,type:'check',t:'نموذج تدريب البنود '+a+' إلى '+(a+4),url:B+'practice-'+a+'-'+(a+4)+'-1/'});});
+for(let i=1;i<=5;i++)S.push({id:'h'+i,u:5,type:'final',t:'نموذج الهيكل '+i,url:B+'haykal-'+i+'/'});
+
+const K='tm-app-g12g-v1';
+let st={done:{},days:{},name:'',best:0};
+try{const s=JSON.parse(localStorage.getItem(K)||'null');if(s)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>dk(new Date());
+const $=id=>document.getElementById(id);
+
+const isDone=s=>!!st.done[s.id];
+const unlocked=i=>i===0||isDone(S[i-1]);
+const unitDone=u=>S.filter(s=>s.u===u).every(isDone);
+const streak=()=>{let c=0,d=new Date();if(!st.days[dk(d)])d.setDate(d.getDate()-1);while(st.days[dk(d)]){c++;d.setDate(d.getDate()-1)}return c};
+const xp=()=>Object.keys(st.done).reduce((a,k)=>a+(k[0]==='b'?10:k[0]==='p'?25:40),0);
+
+const ic={
+ done:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>',
+ cert:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>'
+};
+const medal=(on)=>`<svg viewBox="0 0 64 64" class="medal"><path d="M20 40 14 60l9-4 5 7 6-17z" fill="${on?'#C0392B':'#9AA3B5'}"/><path d="M44 40l6 20-9-4-5 7-6-17z" fill="${on?'#A93226':'#8A93A6'}"/><polygon points="32,4 54,16 54,40 32,52 10,40 10,16" fill="${on?'#D4A843':'#C9CFDB'}"/><polygon points="32,11 48,20 48,36 32,45 16,36 16,20" fill="${on?'#F6EBCB':'#E4E8EF'}"/><text x="32" y="36" text-anchor="middle" font-family="Amiri,serif" font-size="20" font-weight="700" fill="${on?'#8A6A1F':'#7A8396'}">&#8747;</text></svg>`;
+
+function render(){
+ const total=S.length,dn=S.filter(isDone).length,pct=Math.round(dn/total*100);
+ $('pbar').style.width=pct+'%';$('ppct').textContent=pct+'%';$('strk').textContent=streak();$('xp').textContent=xp();
+ const ni=S.findIndex(s=>!isDone(s));
+ const cu=ni<0?4:Math.min(S[ni].u,4);
+ const us=S.filter(s=>s.u===cu),ud=us.filter(isDone).length;
+ $('nextCard').innerHTML=ni<0?`${medal(1)}<div><small>أحسنت</small><b>أنهيت الخطة كاملة</b></div>`:
+  `${medal(unitDone(cu))}<div style="flex:1"><small>الشهادة التالية: الوحدة ${cu+1}</small><b>${esc(U[cu][0])}</b><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px"><span>${ud} من ${us.length} خطوات</span><span>${Math.round(ud/us.length*100)}%</span></div><div class="mini"><i style="width:${ud/us.length*100}%"></i></div></div>`;
+ const off=[0,52,80,52,0,-52,-80,-52];
+ let h='',k=0;
+ S.forEach((s,i)=>{
+  if(i===0||S[i-1].u!==s.u){
+   const fin=s.u===5;
+   h+=`<div class="unit"><div class="n">${fin?'&#8747;':s.u+1}</div><div><h2>${fin?'الاستعداد للاختبار: نماذج الهيكل':esc(U[s.u][0])}</h2><p>${fin?'5 نماذج على شكل الاختبار الوزاري':'البنود '+U[s.u][1]+' إلى '+(U[s.u][1]+4)}</p></div></div><div class="path">`;k=0;
+  }
+  const d=isDone(s),o=!d&&unlocked(i),cls=d?'done':o?'open':'locked';
+  const icon=d?ic.done:!o?ic.lock:s.type==='band'?ic.play:ic.doc;
+  const lbl=s.type==='band'?'البند '+s.n+': '+s.t:s.t;
+  h+=`<button class="node ${cls} ${s.type!=='band'?'check':''}" data-i="${i}" style="--x:${off[k%8]}px">${i===ni?'<div class="tip">ابدأ</div>':''}<div class="c">${icon}</div><span>${esc(lbl)}</span></button>`;
+  k++;
+  if(i===S.length-1||S[i+1].u!==s.u){
+   if(s.u<5){const ok=unitDone(s.u);h+=`<button class="node cert ${ok?'open':'locked'}" data-c="${s.u}" style="--x:${off[k%8]}px"><div class="c">${ok?ic.cert:ic.lock}</div><span>${ok?'شهادة الوحدة '+(s.u+1)+': افتحها':'شهادة الوحدة '+(s.u+1)}</span></button>`}
+   h+='</div>';
+  }
+ });
+ $('path').innerHTML=h;
+ // challenges
+ const t=!!st.days[today()];
+ $('ring').style.strokeDashoffset=t?0:94.2;$('goalT').textContent=t?'أنجزت اليوم: '+st.days[today()]+(st.days[today()]>1?' خطوات':' خطوة'):'0 من 1 درس';$('goalS').textContent=t?'أنجزت هدف اليوم':'ابدأ درس اليوم';
+ const wn=['ح','ن','ث','ر','خ','ج','س'];let w='';
+ for(let j=6;j>=0;j--){const d=new Date();d.setDate(d.getDate()-j);w+=`<div>${wn[d.getDay()]}<b class="${st.days[dk(d)]?'on':''}">${d.getDate()}</b></div>`}
+ $('week').innerHTML=w;
+ st.best=Math.max(st.best||0,streak());
+ $('sDone').textContent=dn;$('sBest').textContent=st.best;
+ let c='',nc=0;
+ U.forEach(([name],u)=>{const ok=unitDone(u);if(ok)nc++;c+=`<button class="cc" data-c="${u}" ${ok?'':'aria-disabled="true"'}>${medal(ok)}<div><b>الوحدة ${u+1}: ${esc(name)}</b><small>${ok?'مفتوحة: اضغط لعرضها':'تُفتح بعد إكمال الوحدة '+(u+1)}</small></div></button>`});
+ $('certs').innerHTML=c;$('sCert').textContent=nc;
+ $('nm').value=st.name||'';
+}
+
+function open(html){$('sheet').innerHTML='<div class="grab"></div>'+html;$('scrim').hidden=false;$('sheet').querySelector('button,a')?.focus()}
+function close(){$('scrim').hidden=true}
+function toast(m){const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout(e._t);e._t=setTimeout(()=>e.hidden=true,2200)}
+
+function step(i){
+ const s=S[i],d=isDone(s),o=unlocked(i);
+ if(!d&&!o){open(`<h3>هذه الخطوة مقفلة</h3><p>أكمل الخطوة السابقة أولاً: «${esc(S[i-1].type==='band'?'البند '+S[i-1].n:S[i-1].t)}».</p><button class="btn p" data-go="${i-1}">اذهب إليها</button><button class="btn o" data-x>إغلاق</button>`);return}
+ let h;
+ if(s.type==='band'){
+  const m=M.includes(s.n);
+  h=`<div class="k">الوحدة ${s.u+1} · البند ${s.n} من الهيكل الوزاري</div><h3>${esc(s.t)}</h3>
+  <ol class="steps"><li><i>1</i>شاهد الحل التفصيلي للبند</li><li><i>2</i>حل أسئلة التدريب بتصحيح فوري</li>${m?'<li><i>3</i>ثبّت المهارة في «تدرّب بإتقان»</li>':''}</ol>
+  <a class="btn s" href="${B}band-${s.n}/">افتح الحل والتدريب</a>${m?`<a class="btn o" href="${B}mastery-${s.n}/">تدرّب بإتقان</a>`:''}`;
+ }else{
+  h=`<div class="k">${s.type==='final'?'الاستعداد للاختبار':'نقطة تحقّق · الوحدة '+(s.u+1)}</div><h3>${esc(s.t)}</h3><p>${s.type==='final'?'نموذج كامل على شكل الاختبار الوزاري، يُصحَّح فوراً.':'اختبر نفسك في بنود الوحدة كلها قبل فتح شهادتها.'}</p>
+  <a class="btn s" href="${s.url}">افتح النموذج</a>`;
+ }
+ h+=d?`<button class="btn o" data-undo="${i}">ألغِ علامة الإنجاز</button>`:`<button class="btn g" data-done="${i}">أنهيت هذه الخطوة</button>`;
+ open(h);
+}
+
+function cert(u){
+ if(!unitDone(u)){open(`<h3>شهادة الوحدة ${u+1} مقفلة</h3><p>أكمل بنود الوحدة الخمسة ونموذج تدريبها لتفتحها.</p><button class="btn o" data-x>إغلاق</button>`);return}
+ const last=S.filter(s=>s.u===u).map(s=>st.done[s.id]).sort().pop()||today();
+ open(`<div class="cert">${medal(1)}<div class="t">شهادة إتمام</div><p>تشهد أكاديمية طه للرياضيات بأن</p><div class="nm">${esc(st.name||'اسم الطالب')}</div><p>أتمّ الوحدة ${u+1}: ${esc(U[u][0])}<br>رياضيات الثاني عشر عام</p><div class="ft"><span>${esc(last)}</span><span>tahamath.com</span></div></div>
+ ${st.name?'<p style="text-align:center">خذ لقطة شاشة وشاركها مع أهلك وأصدقائك.</p>':'<button class="btn p" data-me>اكتب اسمك ليظهر على الشهادة</button>'}<button class="btn o" data-x>إغلاق</button>`);
+}
+
+function show(v){document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+v);document.querySelectorAll('nav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.v===v));if(document.querySelector('nav button[aria-current]'))document.querySelector('nav button[aria-current]').setAttribute('aria-current','page');$('ttl').textContent={plan:'خطتي',chal:'التحديات',cert:'شهاداتي',me:'الملف'}[v];scrollTo(0,0)}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-i],[data-c],[data-done],[data-undo],[data-go],[data-x],[data-me],nav button');
+ if(!t){if(e.target===$('scrim'))close();return}
+ if(t.dataset.v){show(t.dataset.v);return}
+ if(t.dataset.i!==undefined)step(+t.dataset.i);
+ else if(t.dataset.c!==undefined)cert(+t.dataset.c);
+ else if(t.dataset.go!==undefined){step(+t.dataset.go)}
+ else if(t.dataset.done!==undefined){const s=S[+t.dataset.done],u=s.u;st.done[s.id]=today();st.days[today()]=(st.days[today()]||0)+1;save();close();render();
+  if(u<5&&unitDone(u)){toast('مبروك! فُتحت شهادة الوحدة '+(u+1));setTimeout(()=>cert(u),600)}else toast('أحسنت! +'+(s.type==='band'?10:s.type==='check'?25:40)+' نقطة')}
+ else if(t.dataset.undo!==undefined){delete st.done[S[+t.dataset.undo].id];save();close();render()}
+ else if(t.dataset.me!==undefined){close();show('me');$('nm').focus()}
+ else if(t.dataset.x!==undefined)close();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('nm').addEventListener('input',e=>{st.name=e.target.value.trim();save()});
+$('goNext').addEventListener('click',()=>{const i=S.findIndex(s=>!isDone(s));show('plan');if(i>=0)step(i)});
+let armed=false;
+$('reset').addEventListener('click',e=>{if(!armed){armed=true;e.target.textContent='اضغط مرة أخرى للتأكيد';setTimeout(()=>{armed=false;e.target.textContent='مسح تقدّمي والبدء من جديد'},3000);return}st={done:{},days:{},name:st.name,best:0};save();armed=false;e.target.textContent='مسح تقدّمي والبدء من جديد';render();show('plan');toast('بدأت من جديد')});
+render();
+}
+</script>
+</body>
+</html>
