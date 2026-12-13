@@ -7289,6 +7289,11 @@
    "path": "g11-advanced/t2/graph-ellipse/index.html",
    "src": "site/g11-advanced/t2/graph-ellipse/index.html",
    "sha256": "792140d8c23bdc62d6b06b562586ec3cc35cf67c4ec42ce6ab32d1e42a783802"
+  },
+  {
+   "path": "app-preview/index.html",
+   "src": "app-prototype/index.html",
+   "sha256": "3ba448d498ca500a6967197c9a5d3eb6463dfe27cd78a7a983fc1fae6d10cadb"
   }
  ]
 }
